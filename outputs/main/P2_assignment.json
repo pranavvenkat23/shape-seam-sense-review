@@ -1,0 +1,46 @@
+{
+ "Qwen3-VL-4B-Instruct-4bit": {
+  "missing": "P0",
+  "missing_rand": "P0",
+  "missing_v": "P0",
+  "side": "P0",
+  "side_v": "P0",
+  "probe": "P0",
+  "probe_opt": "P0",
+  "probe_hole": "P0",
+  "grid": "P0"
+ },
+ "Qwen3-VL-8B-Instruct-4bit": {
+  "missing": "P1",
+  "missing_rand": "P1",
+  "missing_v": "P1",
+  "side": "P1",
+  "side_v": "P1",
+  "probe": "P0",
+  "probe_opt": "P0",
+  "probe_hole": "P0",
+  "grid": "P0"
+ },
+ "Qwen3.5-9B-4bit": {
+  "missing": "P0",
+  "missing_rand": "P0",
+  "missing_v": "P0",
+  "side": "P0",
+  "side_v": "P0",
+  "probe": "P0",
+  "probe_opt": "P0",
+  "probe_hole": "P0",
+  "grid": "P0"
+ },
+ "gemma-4-12B-it-4bit": {
+  "missing": "P1",
+  "missing_rand": "P1",
+  "missing_v": "P1",
+  "side": "P1",
+  "side_v": "P1",
+  "probe": "P0",
+  "probe_opt": "P0",
+  "probe_hole": "P0",
+  "grid": "P1"
+ }
+}

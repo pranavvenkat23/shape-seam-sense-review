@@ -1,0 +1,7 @@
+# Only needed to re-run models (not needed to reproduce tables and figures).
+# Local models: Apple silicon (MLX). API references incur provider charges.
+mlx==0.32.4
+mlx-vlm==0.7.11
+transformers==5.22.1
+google-genai==2.34.0
+openai==3.42.1

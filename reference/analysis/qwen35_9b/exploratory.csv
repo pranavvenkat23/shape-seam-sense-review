@@ -1,0 +1,16 @@
+model,contrast,est,lo,hi,p
+Qwen3.5-9B-4bit,missing_v - missing [blank-interlock] [56 vs 27],0.18125000000000002,,,0.0009657187411125238
+Qwen3.5-9B-4bit,missing_v - missing [interlock-eroded-upright] [30 vs 19],0.06875,,,0.07620388598073902
+Qwen3.5-9B-4bit,missing_v - missing [interlock-intact-upright] [45 vs 27],0.11250000000000004,,,0.022185460004012846
+Qwen3.5-9B-4bit,missing_v - missing [square-intact-upright] [57 vs 19],0.23750000000000002,,,7.418449668186183e-06
+Qwen3.5-9B-4bit,probe - probe_opt [blank-interlock],0.19079874999999996,0.14687499999999998,0.234375,0.0
+Qwen3.5-9B-4bit,probe_opt - probe_hole [blank-interlock],0.1977239119282755,0.12333462343458101,0.2732958384520885,0.0
+Qwen3.5-9B-4bit,probe - probe_hole [blank-interlock],0.3873506120023026,0.3321917808219178,0.44554539637637225,0.0
+Qwen3.5-9B-4bit,probe - probe_opt [interlock-eroded-upright],0.162640625,0.11562500000000009,0.2093750000000001,0.0
+Qwen3.5-9B-4bit,probe_opt - probe_hole [interlock-eroded-upright],0.26864018276859836,0.1921275213379049,0.34200715885581034,0.0
+Qwen3.5-9B-4bit,probe - probe_hole [interlock-eroded-upright],0.4317541770980457,0.376182234037729,0.48819414113851795,0.0
+Qwen3.5-9B-4bit,probe - probe_opt [interlock-intact-upright],0.1406615625,0.09375,0.1875,0.0
+Qwen3.5-9B-4bit,probe_opt - probe_hole [interlock-intact-upright],0.22943912915566403,0.1509597349164112,0.3065080766835903,0.0
+Qwen3.5-9B-4bit,probe - probe_hole [interlock-intact-upright],0.36895908959499824,0.3106290920805183,0.4258010811065326,0.0
+Qwen3.5-9B-4bit,BELOW chance side [interlock-eroded-rotated] 25/160,-0.09375,,,0.005924727087990994
+Qwen3.5-9B-4bit,BELOW chance side_v [interlock-intact-upright] 10/160,-0.1875,,,7.252204248348493e-10

@@ -1,0 +1,17 @@
+task,condition,domain,n,acc,p_above_chance
+missing,square-eroded-rotated,fluorescence,40,0.325,0.1791342423460413
+missing,square-eroded-rotated,histology,40,0.5,0.0005724311071761386
+missing,square-eroded-rotated,natural,40,0.5,0.0005724311071761386
+missing,square-eroded-rotated,oct,40,0.525,0.00017485408580456463
+missing,square-eroded-upright,fluorescence,40,0.2,0.8180458459994171
+missing,square-eroded-upright,histology,40,0.4,0.026244884083742925
+missing,square-eroded-upright,natural,40,0.525,0.00017485408580456463
+missing,square-eroded-upright,oct,40,0.525,0.00017485408580456463
+side,square-eroded-rotated,fluorescence,40,0.35,0.10323172405979389
+side,square-eroded-rotated,histology,40,0.5,0.0005724311071761386
+side,square-eroded-rotated,natural,40,0.6,2.8259666800301272e-06
+side,square-eroded-rotated,oct,40,0.6,2.8259666800301272e-06
+side,square-eroded-upright,fluorescence,40,0.45,0.00465146807968969
+side,square-eroded-upright,histology,40,0.45,0.00465146807968969
+side,square-eroded-upright,natural,40,0.575,1.2304558067268857e-05
+side,square-eroded-upright,oct,40,0.5,0.0005724311071761386

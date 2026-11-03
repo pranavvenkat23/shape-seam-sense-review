@@ -1,0 +1,20 @@
+model,contrast,est,lo,hi,p,p_holm
+gemma-4-12B-it-4bit,P1 seam>shape [side],0.049266875,-0.03125,0.13125,0.1372,1.0
+gemma-4-12B-it-4bit,P2 shape-only acc [side] (claim if hi < .35),0.19375,0.1375,0.25,,
+gemma-4-12B-it-4bit,P3 shape gain when eroded [side] (claim if hi <= .10),-0.0690475,-0.15625,0.012500000000000011,,
+gemma-4-12B-it-4bit,"P4 rotation cost [side,natural]",-0.07517249999999999,-0.225,0.09999999999999998,0.8574,1.0
+gemma-4-12B-it-4bit,"P4 rotation cost [side,histology]",0.0482775,-0.125,0.2,0.3273,1.0
+gemma-4-12B-it-4bit,"P4 rotation cost [side,oct]",0.0511525,-0.15000000000000002,0.22500000000000003,0.3404,1.0
+gemma-4-12B-it-4bit,"P4 rotation cost [side,fluorescence]",0.0249925,-0.125,0.19999999999999998,0.4552,1.0
+gemma-4-12B-it-4bit,P1 seam>shape [missing],0.03174875,-0.056249999999999994,0.11874999999999997,0.25,1.0
+gemma-4-12B-it-4bit,P2 shape-only acc [missing] (claim if hi < .35),0.4,0.33109375000000013,0.475,,
+gemma-4-12B-it-4bit,P3 shape gain when eroded [missing] (claim if hi <= .10),-0.024577500000000002,-0.10625000000000001,0.056249999999999994,,
+gemma-4-12B-it-4bit,"P4 rotation cost [missing,natural]",0.07462750000000001,-0.07500000000000001,0.22499999999999998,0.1982,1.0
+gemma-4-12B-it-4bit,"P4 rotation cost [missing,histology]",-0.04959500000000001,-0.225,0.10000000000000003,0.7629,1.0
+gemma-4-12B-it-4bit,"P4 rotation cost [missing,oct]",-0.1002375,-0.325,0.125,0.8337,1.0
+gemma-4-12B-it-4bit,"P4 rotation cost [missing,fluorescence]",0.10152,-0.07500000000000001,0.275,0.1643,1.0
+gemma-4-12B-it-4bit,P5 cal - text accuracy [side],0.02777777777777779,,,,
+gemma-4-12B-it-4bit,P6 missing_rand > missing (full cue) [35 vs 18],0.10625000000000001,,,0.013504158826861179,0.14854574709547297
+gemma-4-12B-it-4bit,P7 in-context probe_opt (shape-only image),0.8,0.75625,0.84375,,
+gemma-4-12B-it-4bit,P7 in-context probe_hole (shape-only image),0.5510204081632653,0.4931506849315068,0.6081081081081081,,
+gemma-4-12B-it-4bit,P8 missing_v > missing (full cue) [86 vs 7],0.49374999999999997,,,1.039114653923442e-18,1.2469375847081303e-17

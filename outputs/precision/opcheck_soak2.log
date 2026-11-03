@@ -1,0 +1,43 @@
+{"n": 20, "type": "interlock-intact-upright/missing_v", "s": 4.591, "swap_gb": 1.965, "pressure": 1, "free_pct": 25, "peak_gb": 9.88}
+{"n": 40, "type": "blank-interlock/probe_hole", "s": 3.506, "swap_gb": 1.957, "pressure": 1, "free_pct": 24, "peak_gb": 9.88}
+{"n": 60, "type": "interlock-intact-upright/missing_v", "s": 4.995, "swap_gb": 1.926, "pressure": 1, "free_pct": 23, "peak_gb": 9.88}
+{"n": 80, "type": "blank-interlock/probe_hole", "s": 3.512, "swap_gb": 1.926, "pressure": 1, "free_pct": 23, "peak_gb": 9.88}
+{"n": 100, "type": "interlock-intact-upright/missing_v", "s": 4.944, "swap_gb": 1.918, "pressure": 1, "free_pct": 23, "peak_gb": 9.88}
+{"n": 120, "type": "blank-interlock/probe_hole", "s": 3.493, "swap_gb": 1.871, "pressure": 1, "free_pct": 22, "peak_gb": 9.88}
+{"n": 140, "type": "interlock-intact-upright/missing_v", "s": 4.812, "swap_gb": 1.863, "pressure": 1, "free_pct": 22, "peak_gb": 9.88}
+{"n": 160, "type": "blank-interlock/probe_hole", "s": 3.448, "swap_gb": 1.863, "pressure": 1, "free_pct": 22, "peak_gb": 9.88}
+{
+ "items": 160,
+ "peak_mlx_memory_gb": 9.88,
+ "swap_gb_at_1": 1.98,
+ "swap_gb_at_80": 1.926,
+ "swap_gb_at_160": 1.863,
+ "swap_growth_80_160_gb": -0.063,
+ "pressure_warning_frac_81_160": 0.0,
+ "pressure_critical_any": false,
+ "free_pct_min": 17,
+ "block_means_s": [
+  2.89,
+  2.97,
+  2.97,
+  2.97
+ ],
+ "last_vs_first_block": 1.03,
+ "per_type_mean_s": {
+  "blank-interlock/probe_hole": 3.4523999999999995,
+  "interlock-intact-upright/missing_v": 4.82325,
+  "blank-interlock/missing": 3.35555,
+  "blank-interlock/probe": 0.708,
+  "interlock-intact-upright/missing": 3.4555,
+  "interlock-intact-upright/missing_rand": 3.3342,
+  "blank-interlock/probe_opt": 3.3398000000000003,
+  "interlock-intact-upright/side": 1.1222999999999999
+ },
+ "projected_full_run_h": 1.64,
+ "criteria": {
+  "a_swap_stable": true,
+  "b_pressure_ok": true,
+  "c_speed_ok": true
+ },
+ "proceed": true
+}

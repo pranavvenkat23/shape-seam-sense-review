@@ -1,0 +1,22 @@
+\begin{table}[!t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Cell & Q3VL-4B & Q3VL-8B & Q3.5-9B & Gemma \\
+\midrule
+\task{missing}, full cue & 0.33 / 0.29 & 0.28 / 0.25 & 0.26 / 0.28 & 0.30 / 0.31 \\
+\task{missing}, shape only & 0.38 / 0.33 & 0.30 / 0.29 & 0.29 / 0.31 & 0.40 / 0.34 \\
+\task{missing-rand}, full cue & 0.46 / 0.36 & 0.39 / 0.29 & 0.44 / 0.39 & 0.41 / 0.37 \\
+\task{missing-v}, full cue & 0.70 / 0.46 & 0.34 / 0.30 & 0.37 / 0.35 & 0.79 / 0.66 \\
+\task{side}, full cue & 0.27 / 0.23 & 0.28 / 0.23 & 0.21 / 0.27 & 0.24 / 0.19 \\
+\task{probe} (isolated), shape only & 0.78 / 0.71 & 0.74 / 0.73 & 1.00 / 0.96 & 0.99 / 0.98 \\
+\task{probe-opt}, shape only & 0.67 / 0.50 & 0.71 / 0.69 & 0.81 / 0.68 & 0.80 / 0.76 \\
+\task{probe-hole}, shape only & 0.52 / 0.55 & 0.49 / 0.50 & 0.61 / 0.63 & 0.55 / 0.49 \\
+\task{probe-nbr} (control), shape only & 0.49 / 0.46 & 0.48 / 0.49 & 0.59 / 0.52 & 0.48 / 0.52 \\
+\bottomrule
+\end{tabular}
+\caption{Calibrated / raw-text accuracy for key cells of the local models (chance 0.25 for \task{missing} and \task{side}, 0.50 for probes). Every claim in the text holds under both metrics unless stated.}
+\label{tab:caltext}
+\end{table}

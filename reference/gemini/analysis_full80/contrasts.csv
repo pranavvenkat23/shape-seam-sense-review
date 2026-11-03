@@ -1,0 +1,20 @@
+model,contrast,est,lo,hi,p,p_holm
+gemini-3.8-flash,P1 seam>shape [side],0.11928312499999999,0.018750000000000044,0.21875,0.0111,0.1221
+gemini-3.8-flash,P2 shape-only acc [side] (claim if hi < .35),0.83125,0.775,0.8875,,
+gemini-3.8-flash,P3 shape gain when eroded [side] (claim if hi <= .10),0.037623750000000004,-0.062499999999999944,0.13125000000000003,,
+gemini-3.8-flash,"P4 rotation cost [side,natural]",-0.024945,-0.19999999999999996,0.15000000000000002,0.6691,1.0
+gemini-3.8-flash,"P4 rotation cost [side,histology]",-0.0498375,-0.27499999999999997,0.175,0.7131,1.0
+gemini-3.8-flash,"P4 rotation cost [side,oct]",-0.0990125,-0.275,0.07500000000000007,0.8877,1.0
+gemini-3.8-flash,"P4 rotation cost [side,fluorescence]",0.10031,-0.15000000000000002,0.35,0.243,1.0
+gemini-3.8-flash,P1 seam>shape [missing],-0.11954124999999999,-0.2375,-0.006249999999999978,0.9806,1.0
+gemini-3.8-flash,P2 shape-only acc [missing] (claim if hi < .35),0.94375,0.90625,0.975,,
+gemini-3.8-flash,P3 shape gain when eroded [missing] (claim if hi <= .10),0.26941375,0.15625,0.38125,,
+gemini-3.8-flash,"P4 rotation cost [missing,natural]",0.022085000000000004,-0.25,0.30000000000000004,0.4823,1.0
+gemini-3.8-flash,"P4 rotation cost [missing,histology]",-0.0993,-0.30000000000000004,0.10000000000000003,0.8544,1.0
+gemini-3.8-flash,"P4 rotation cost [missing,oct]",0.00010250000000000066,-0.22500000000000003,0.22500000000000003,0.5404,1.0
+gemini-3.8-flash,"P4 rotation cost [missing,fluorescence]",-0.1256775,-0.275,0.024999999999999994,0.9682,1.0
+gemini-3.8-flash,P5 cal - text accuracy [side],,,,,
+gemini-3.8-flash,P6 missing_rand > missing (full cue) [7 vs 3],0.06875000000000009,,,0.171875,1.0
+gemini-3.8-flash,P7 in-context probe_opt (shape-only image),1.0,1.0,1.0,,
+gemini-3.8-flash,P7 in-context probe_hole (shape-only image),0.972972972972973,0.9455782312925171,0.993421052631579,,
+gemini-3.8-flash,P8 missing_v > missing (full cue) [10 vs 0],0.14375000000000004,,,0.0009765625,0.01171875

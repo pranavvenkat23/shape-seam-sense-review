@@ -1,0 +1,19 @@
+task,condition,metric,cal_choice_agreement,est,lo,hi,p,n,bf16_only,q4_only,p_holm,verdict
+missing,interlock-intact-upright,acc_cal,0.6625,0.03125,-0.0375,0.1,0.4941505849415059,160,18,13,1.0,equivalent within +-0.10
+missing,interlock-intact-upright,acc_text,0.6625,-0.04375,-0.1,0.01875,0.23257674232576742,160,9,16,1.0,equivalent within +-0.10
+side,interlock-intact-upright,acc_cal,0.775,0.0,-0.04375,0.04375,1.0,160,7,7,1.0,equivalent within +-0.10
+side,interlock-intact-upright,acc_text,0.775,0.025,-0.01875,0.06875,0.39076092390760925,160,8,4,1.0,equivalent within +-0.10
+missing_rand,interlock-intact-upright,acc_cal,0.65625,-0.01875,-0.0875,0.05,0.7278272172782722,160,14,17,1.0,equivalent within +-0.10
+missing_rand,interlock-intact-upright,acc_text,0.65625,-0.075,-0.1375,-0.0125,0.028597140285971403,160,7,19,0.20017998200179982,inconclusive
+missing_v,interlock-intact-upright,acc_cal,0.66875,-0.225,-0.3,-0.15625,9.999000099990002e-05,160,1,37,0.0008999100089991002,difference
+missing_v,interlock-intact-upright,acc_text,0.66875,-0.0875,-0.14375,-0.03125,0.005699430056994301,160,5,19,0.04559544045595441,difference
+missing,blank-interlock,acc_cal,0.79375,-0.025,-0.06875,0.01875,0.3935606439356064,160,5,9,1.0,equivalent within +-0.10
+missing,blank-interlock,acc_text,0.79375,0.0125,-0.05,0.075,0.8327167283271673,160,13,11,1.0,equivalent within +-0.10
+probe,blank-interlock,acc_cal,0.9,0.03125,-0.00625,0.065625,0.1250874912508749,320,21,11,0.8756124387561243,equivalent within +-0.10
+probe,blank-interlock,acc_text,0.9,-0.09375,-0.13125,-0.059375,9.999000099990002e-05,320,8,38,0.0008999100089991002,difference
+probe_opt,blank-interlock,acc_cal,0.878125,0.046875,0.00625,0.090625,0.0415958404159584,320,27,12,0.3327667233276672,equivalent within +-0.10
+probe_opt,blank-interlock,acc_text,0.878125,-0.003125,-0.009375,0.0,1.0,320,0,1,1.0,equivalent within +-0.10
+probe_hole,blank-interlock,acc_cal,0.8707482993197279,0.006802721088435374,-0.03103448275862069,0.04529616724738676,0.8640135986401359,294,20,18,1.0,equivalent within +-0.10
+probe_hole,blank-interlock,acc_text,0.8707482993197279,-0.03741496598639456,-0.07508532423208192,0.0,0.08359164083591641,294,12,23,0.5015498450154985,equivalent within +-0.10
+probe_nbr,blank-interlock,acc_cal,0.7891156462585034,0.04081632653061224,-0.013793103448275862,0.09722222222222222,0.19638036196380362,294,37,25,1.0,equivalent within +-0.10
+probe_nbr,blank-interlock,acc_text,0.7891156462585034,0.027210884353741496,-0.034482758620689655,0.08783783783783784,0.44735526447355267,294,66,58,1.0,equivalent within +-0.10

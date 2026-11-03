@@ -1,0 +1,10 @@
+condition,grid,missing,missing_rand,side
+blank-interlock,0.0375,0.3,,0.31875
+interlock-eroded-rotated,0.3,0.5625,,0.4375
+interlock-eroded-upright,0.2875,0.5125,,0.4625
+interlock-intact-rotated,1.0,1.0,,0.99375
+interlock-intact-upright,1.0,1.0,1.0,0.975
+square-eroded-rotated,0.4,0.85,,0.44375
+square-eroded-upright,0.425,0.825,,0.525
+square-intact-rotated,1.0,1.0,,0.99375
+square-intact-upright,1.0,1.0,1.0,0.95625

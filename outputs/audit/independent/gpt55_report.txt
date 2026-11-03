@@ -1,0 +1,24 @@
+== integrity
+records 640, unique ids 640, planned 640 (unique 640), planned == recorded: True
+unknown ids 0; tasks {'missing': 640}
+conditions {'interlock-intact-upright': 160, 'blank-interlock': 160, 'square-intact-upright': 160, 'square-eroded-upright': 160}
+crops per condition: {'interlock-intact-upright': 80, 'blank-interlock': 80, 'square-intact-upright': 80, 'square-eroded-upright': 80}
+response_model {'gpt-5.5-2026-04-23': 640}; status {'completed': 640}; tier {'batch': 640}
+settings as frozen: 640/640; max output tokens used 2719
+== requests sent (batch input files)
+ids with a saved request 640/640; submitted more than once 0
+image bytes identical to item PNG 640/640; prompt identical 640/640; frozen request settings 640/640
+pilot sources 12, confirmatory sources 80, overlap 0
+== pairing (same task instance has the same answer key in all four conditions)
+instances 160, with one answer in all conditions 160
+answer letters {'A': 192, 'B': 172, 'D': 156, 'C': 120}
+== parsing and accuracy
+independent parse agrees with parse_final 640/640; unparsed 0; reply lengths {1: 640}
+   interlock-intact-upright: 0.637 [0.556, 0.719] k=102/160 | analysis 0.637 [0.550, 0.719]
+   blank-interlock: 0.675 [0.600, 0.750] k=108/160 | analysis 0.675 [0.600, 0.744]
+   square-intact-upright: 0.512 [0.431, 0.600] k=82/160 | analysis 0.512 [0.431, 0.594]
+   square-eroded-upright: 0.369 [0.287, 0.456] k=59/160 | analysis 0.369 [0.287, 0.456]
+   shape removed: +0.125 [+0.000, +0.250] 56 vs 36, p2=0.0470 | analysis +0.125 [+0.000, +0.256] 56 vs 36, p=0.0470
+   content removed: -0.037 [-0.131, +0.056] 24 vs 30, p2=0.4966 | analysis -0.037 [-0.131, +0.056] 24 vs 30, p=0.4966
+   seams degraded: +0.144 [+0.050, +0.244] 45 vs 22, p2=0.0067 | analysis +0.144 [+0.044, +0.244] 45 vs 22, p=0.0067
+   shape vs content: +0.163 [+0.056, +0.269] 54 vs 28, p2=0.0054 | analysis +0.163 [+0.056, +0.269] 54 vs 28, p=0.0054

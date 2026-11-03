@@ -1,0 +1,11 @@
+model,contrast,est,lo,hi,p
+gemini-3.8-flash,missing_v - missing [blank-interlock] [2 vs 2],0.03125,,,0.6875
+gemini-3.8-flash,missing_v - missing [interlock-intact-upright] [10 vs 0],0.14375000000000004,,,0.0009765625
+gemini-3.8-flash,probe - probe_opt [blank-interlock],,,,
+gemini-3.8-flash,probe_opt - probe_hole [blank-interlock],0.026980576145575703,0.0066225165562914245,0.05369127516778527,0.0145
+gemini-3.8-flash,probe - probe_hole [blank-interlock],,,,
+gemini-3.8-flash,probe - probe_opt [interlock-intact-upright],,,,
+gemini-3.8-flash,probe_opt - probe_hole [interlock-intact-upright],0.13518847425420255,0.08965517241379306,0.18367346938775508,0.0
+gemini-3.8-flash,probe - probe_hole [interlock-intact-upright],,,,
+gemini-3.8-flash,blank - full [side] [18 vs 17] (two-sided p),0.006191875,-0.06874999999999998,0.08125000000000004,1.0
+gemini-3.8-flash,blank - full [missing] [21 vs 7] (two-sided p),0.087224375,0.025000000000000022,0.1499999999999999,0.012540951371192932

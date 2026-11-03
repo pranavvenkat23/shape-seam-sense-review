@@ -1,0 +1,16 @@
+model,contrast,est,lo,hi,p
+gemma-4-12B-it-4bit,missing_v - missing [blank-interlock] [85 vs 8],0.48124999999999996,,,1.1322472292532247e-17
+gemma-4-12B-it-4bit,missing_v - missing [interlock-eroded-upright] [44 vs 19],0.15625,,,0.0011137657554940172
+gemma-4-12B-it-4bit,missing_v - missing [interlock-intact-upright] [86 vs 7],0.49374999999999997,,,1.039114653923442e-18
+gemma-4-12B-it-4bit,missing_v - missing [square-intact-upright] [78 vs 10],0.425,,,1.666066803851505e-14
+gemma-4-12B-it-4bit,probe - probe_opt [blank-interlock],0.1939446875,0.15000000000000002,0.24062499999999998,0.0
+gemma-4-12B-it-4bit,probe_opt - probe_hole [blank-interlock],0.2490722005473147,0.1766368371212121,0.319845426128448,0.0
+gemma-4-12B-it-4bit,probe - probe_hole [blank-interlock],0.44276373387507756,0.38431697981470336,0.5003489583333333,0.0
+gemma-4-12B-it-4bit,probe - probe_opt [interlock-eroded-upright],0.1440421875,0.09687500000000004,0.19374999999999998,0.0
+gemma-4-12B-it-4bit,probe_opt - probe_hole [interlock-eroded-upright],0.22687541742176245,0.15500172757985262,0.2980198883981858,0.0
+gemma-4-12B-it-4bit,probe - probe_hole [interlock-eroded-upright],0.3705334433227956,0.3024396087016254,0.4400734280198566,0.0
+gemma-4-12B-it-4bit,probe - probe_opt [interlock-intact-upright],0.2311378125,0.18125000000000002,0.28437499999999993,0.0
+gemma-4-12B-it-4bit,probe_opt - probe_hole [interlock-intact-upright],0.19029267238612493,0.11224202391384555,0.26892077850877183,0.0
+gemma-4-12B-it-4bit,probe - probe_hole [interlock-intact-upright],0.4198713785276681,0.3626910534153751,0.478125,0.0
+gemma-4-12B-it-4bit,blank - full [side] [11 vs 18] (two-sided p),-0.043973125,-0.10625000000000001,0.01874999999999999,0.26493089646101
+gemma-4-12B-it-4bit,blank - full [missing] [37 vs 21] (two-sided p),0.099765625,0.006249999999999978,0.19374999999999998,0.047940324071666984

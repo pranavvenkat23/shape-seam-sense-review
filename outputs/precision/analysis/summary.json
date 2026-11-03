@@ -1,0 +1,57 @@
+{
+ "gate_bf16": {
+  "missing acc_cal": {
+   "acc": 0.35625,
+   "p": 0.0017921757185439334
+  },
+  "missing acc_text": {
+   "acc": 0.25,
+   "p": 0.5303193000561341
+  },
+  "side acc_cal": {
+   "acc": 0.26875,
+   "p": 0.3197860871273204
+  },
+  "side acc_text": {
+   "acc": 0.25,
+   "p": 0.5303193000561341
+  }
+ },
+ "bf16_passes_full_cue_check": true,
+ "contrasts_bf16": {
+  "P6 missing_rand - missing (full cue)": {
+   "est": 0.08125,
+   "lo": -0.00625,
+   "hi": 0.16875,
+   "p": 0.10028997100289971,
+   "n": 160,
+   "bf16_only": 30,
+   "q4_only": 17
+  },
+  "P8 missing_v - missing (full cue)": {
+   "est": 0.11875,
+   "lo": 0.00625,
+   "hi": 0.23125,
+   "p": 0.051894810518948106,
+   "n": 160,
+   "bf16_only": 42,
+   "q4_only": 23
+  },
+  "gradient probe - probe_opt (blank, crop means)": {
+   "est": 0.096875,
+   "lo": 0.034375,
+   "hi": 0.15625
+  },
+  "gradient probe_opt - probe_hole (blank, crop means)": {
+   "est": 0.18854166666666666,
+   "lo": 0.1125,
+   "hi": 0.2666666666666667
+  },
+  "gradient probe_opt - probe_nbr (blank, crop means)": {
+   "est": 0.1885416666666667,
+   "lo": 0.11354166666666668,
+   "hi": 0.2625
+  }
+ },
+ "note": "Gate = descriptive of bf16. Precision effects only from paired.csv."
+}

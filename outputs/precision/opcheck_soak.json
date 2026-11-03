@@ -1,0 +1,35 @@
+{
+ "items": 160,
+ "peak_mlx_memory_gb": 9.88,
+ "swap_gb_at_1": 4.919,
+ "swap_gb_at_80": 4.783,
+ "swap_gb_at_160": 5.177,
+ "swap_growth_80_160_gb": 0.394,
+ "pressure_warning_frac_81_160": 0.3125,
+ "pressure_critical_any": false,
+ "free_pct_min": 16,
+ "block_means_s": [
+  2.89,
+  2.96,
+  2.81,
+  2.6
+ ],
+ "last_vs_first_block": 0.9,
+ "per_type_mean_s": {
+  "blank-interlock/missing": 3.1846,
+  "blank-interlock/probe_hole": 3.2634499999999997,
+  "interlock-intact-upright/missing_v": 4.57245,
+  "interlock-intact-upright/missing_rand": 3.1971,
+  "blank-interlock/probe": 0.6970000000000001,
+  "blank-interlock/probe_opt": 3.16555,
+  "interlock-intact-upright/missing": 3.35445,
+  "interlock-intact-upright/side": 1.0932000000000002
+ },
+ "projected_full_run_h": 1.56,
+ "criteria": {
+  "a_swap_stable": true,
+  "b_pressure_ok": false,
+  "c_speed_ok": true
+ },
+ "proceed": false
+}

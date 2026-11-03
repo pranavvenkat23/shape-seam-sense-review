@@ -1,0 +1,30 @@
+[
+ {
+  "id": "fluorescence|bbbc039/IXMtest_B12_s2_w19F7|missing1|square-eroded-rotated",
+  "mine": "C",
+  "theirs": null,
+  "answer": "C",
+  "tail": "ait, in Candidate C, the bottom-left blob touches the LEFT edge at the bottom!\nAnd row 2, col 1 has a blob touching the RIGHT edge at the bottom!\nTHEY MATCH!\nIn"
+ },
+ {
+  "id": "fluorescence|bbbc039/IXMtest_N23_s2_w1638|missing1|square-intact-upright",
+  "mine": "A",
+  "theirs": null,
+  "answer": "C",
+  "tail": "it, what about the right side of the cutout?\nAt x = 559 (the right edge of the cutout):\nLook to the right of the cutout: at (587, 330) there is a vertical cell."
+ },
+ {
+  "id": "oct|oct/231|missing1|interlock-eroded-upright",
+  "mine": "C",
+  "theirs": null,
+  "answer": "D",
+  "tail": "keyhole tab?\n    - Look at Piece (Row 2, Col 3): on its left side, there is a circular indent.\n    - Wait, Candidate C has a circular cutout on the right!\n    -"
+ },
+ {
+  "id": "fluorescence|bbbc039/IXMtest_J17_s1_w19E7|side1|square-eroded-upright",
+  "mine": "top",
+  "theirs": null,
+  "answer": "left",
+  "tail": " the top edge of Piece 2:\nLook at the cell in Piece 2 (the bumpy one):\nDoes it touch the top edge of Piece 2?\nWait, the magenta line is at the top.\nIs the bumpy"
+ }
+]

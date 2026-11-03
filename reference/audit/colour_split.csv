@@ -1,0 +1,37 @@
+model,task,condition,acc,n,metric,acc_colour_right,n_right,acc_colour_wrong,n_wrong,fisher_p_greater
+colour baseline,missing_rand,interlock-intact-upright,0.55625,160.0,,,,,,
+colour baseline,missing,interlock-intact-upright,0.19375,160.0,,,,,,
+colour baseline,missing_rand,square-intact-upright,0.58125,160.0,,,,,,
+colour baseline,missing,square-intact-upright,0.3,160.0,,,,,,
+Qwen3-VL-4B-Instruct-4bit,missing_rand,interlock-intact-upright,,,acc_cal,0.4606741573033708,89.0,0.4507042253521127,71.0,0.5137420444221382
+Qwen3-VL-4B-Instruct-4bit,missing_rand,interlock-intact-upright,,,acc_text,0.3146067415730337,89.0,0.4225352112676056,71.0,0.9424331037205882
+Qwen3-VL-4B-Instruct-4bit,missing,interlock-intact-upright,,,acc_cal,0.3870967741935484,31.0,0.31007751937984496,129.0,0.2684249823353
+Qwen3-VL-4B-Instruct-4bit,missing,interlock-intact-upright,,,acc_text,0.3870967741935484,31.0,0.2713178294573643,129.0,0.14682213810523218
+Qwen3-VL-4B-Instruct-4bit,missing_rand,square-intact-upright,,,acc_cal,0.43010752688172044,93.0,0.208955223880597,67.0,0.00266828732319331
+Qwen3-VL-4B-Instruct-4bit,missing_rand,square-intact-upright,,,acc_text,0.3655913978494624,93.0,0.1791044776119403,67.0,0.007602745683287745
+Qwen3-VL-4B-Instruct-4bit,missing,square-intact-upright,,,acc_cal,0.08333333333333333,48.0,0.24107142857142858,112.0,0.9964450751177675
+Qwen3-VL-4B-Instruct-4bit,missing,square-intact-upright,,,acc_text,0.0625,48.0,0.24107142857142858,112.0,0.9990935215779466
+Qwen3-VL-8B-Instruct-4bit,missing_rand,interlock-intact-upright,,,acc_cal,0.42696629213483145,89.0,0.3380281690140845,71.0,0.16259548246940084
+Qwen3-VL-8B-Instruct-4bit,missing_rand,interlock-intact-upright,,,acc_text,0.3258426966292135,89.0,0.2535211267605634,71.0,0.20554812691728433
+Qwen3-VL-8B-Instruct-4bit,missing,interlock-intact-upright,,,acc_cal,0.2903225806451613,31.0,0.2713178294573643,129.0,0.49607365764219186
+Qwen3-VL-8B-Instruct-4bit,missing,interlock-intact-upright,,,acc_text,0.3225806451612903,31.0,0.23255813953488372,129.0,0.20712027426665916
+Qwen3-VL-8B-Instruct-4bit,missing_rand,square-intact-upright,,,acc_cal,0.3870967741935484,93.0,0.29850746268656714,67.0,0.16084959359241474
+Qwen3-VL-8B-Instruct-4bit,missing_rand,square-intact-upright,,,acc_text,0.34408602150537637,93.0,0.26865671641791045,67.0,0.20007194267038894
+Qwen3-VL-8B-Instruct-4bit,missing,square-intact-upright,,,acc_cal,0.20833333333333334,48.0,0.21428571428571427,112.0,0.6100676172327355
+Qwen3-VL-8B-Instruct-4bit,missing,square-intact-upright,,,acc_text,0.10416666666666667,48.0,0.24107142857142858,112.0,0.9892850309085621
+Qwen3.5-9B-4bit,missing_rand,interlock-intact-upright,,,acc_cal,0.5168539325842697,89.0,0.352112676056338,71.0,0.02689443101023116
+Qwen3.5-9B-4bit,missing_rand,interlock-intact-upright,,,acc_text,0.4606741573033708,89.0,0.29577464788732394,71.0,0.024328032376667728
+Qwen3.5-9B-4bit,missing,interlock-intact-upright,,,acc_cal,0.22580645161290322,31.0,0.26356589147286824,129.0,0.7411999804093399
+Qwen3.5-9B-4bit,missing,interlock-intact-upright,,,acc_text,0.2903225806451613,31.0,0.2713178294573643,129.0,0.49607365764219186
+Qwen3.5-9B-4bit,missing_rand,square-intact-upright,,,acc_cal,0.45161290322580644,93.0,0.3283582089552239,67.0,0.07939468389525178
+Qwen3.5-9B-4bit,missing_rand,square-intact-upright,,,acc_text,0.45161290322580644,93.0,0.34328358208955223,67.0,0.11228660765915087
+Qwen3.5-9B-4bit,missing,square-intact-upright,,,acc_cal,0.25,48.0,0.24107142857142858,112.0,0.5264437952550234
+Qwen3.5-9B-4bit,missing,square-intact-upright,,,acc_text,0.0,48.0,0.30357142857142855,112.0,1.0
+gemma-4-12B-it-4bit,missing_rand,interlock-intact-upright,,,acc_cal,0.4044943820224719,89.0,0.4084507042253521,71.0,0.5845659038516704
+gemma-4-12B-it-4bit,missing_rand,interlock-intact-upright,,,acc_text,0.3707865168539326,89.0,0.36619718309859156,71.0,0.542476575051266
+gemma-4-12B-it-4bit,missing,interlock-intact-upright,,,acc_cal,0.45161290322580644,31.0,0.26356589147286824,129.0,0.03573787298751864
+gemma-4-12B-it-4bit,missing,interlock-intact-upright,,,acc_text,0.41935483870967744,31.0,0.27906976744186046,129.0,0.09759966756979689
+gemma-4-12B-it-4bit,missing_rand,square-intact-upright,,,acc_cal,0.41935483870967744,93.0,0.26865671641791045,67.0,0.035494703539090525
+gemma-4-12B-it-4bit,missing_rand,square-intact-upright,,,acc_text,0.3655913978494624,93.0,0.2835820895522388,67.0,0.1797173868254378
+gemma-4-12B-it-4bit,missing,square-intact-upright,,,acc_cal,0.22916666666666666,48.0,0.24107142857142858,112.0,0.6374510919700092
+gemma-4-12B-it-4bit,missing,square-intact-upright,,,acc_text,0.0,48.0,0.36607142857142855,112.0,1.0

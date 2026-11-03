@@ -1,0 +1,18 @@
+model,contrast,est,lo,hi,p
+Qwen3-VL-8B-Instruct-4bit,missing_v - missing [blank-interlock] [11 vs 40],-0.18125,,,0.9999926311420575
+Qwen3-VL-8B-Instruct-4bit,missing_v - missing [interlock-eroded-upright] [42 vs 20],0.13749999999999998,,,0.003574366916581533
+Qwen3-VL-8B-Instruct-4bit,missing_v - missing [interlock-intact-upright] [47 vs 36],0.06874999999999998,,,0.136134472986024
+Qwen3-VL-8B-Instruct-4bit,missing_v - missing [square-intact-upright] [52 vs 20],0.19999999999999998,,,0.00010385801511337024
+Qwen3-VL-8B-Instruct-4bit,probe - probe_opt [blank-interlock],0.0310890625,-0.043749999999999956,0.10312500000000002,0.2178
+Qwen3-VL-8B-Instruct-4bit,probe_opt - probe_hole [blank-interlock],0.22006540756732976,0.1441384253017556,0.2940899493243243,0.0
+Qwen3-VL-8B-Instruct-4bit,probe - probe_hole [blank-interlock],0.25013023115248184,0.1697851037217212,0.3313896048109965,0.0
+Qwen3-VL-8B-Instruct-4bit,probe - probe_opt [interlock-eroded-upright],0.0907528125,0.021874999999999978,0.15937500000000004,0.0049
+Qwen3-VL-8B-Instruct-4bit,probe_opt - probe_hole [interlock-eroded-upright],0.15659679578864646,0.08434343434343439,0.22887100565246576,0.0
+Qwen3-VL-8B-Instruct-4bit,probe - probe_hole [interlock-eroded-upright],0.24728401785366433,0.1739260242623534,0.3197095959595959,0.0
+Qwen3-VL-8B-Instruct-4bit,probe - probe_opt [interlock-intact-upright],0.0781759375,0.0031250000000000444,0.15312500000000007,0.0222
+Qwen3-VL-8B-Instruct-4bit,probe_opt - probe_hole [interlock-intact-upright],0.16882094293532,0.09062290969899661,0.24799457668057695,0.0
+Qwen3-VL-8B-Instruct-4bit,probe - probe_hole [interlock-intact-upright],0.24625779773949133,0.17208017676767678,0.3216676973819831,0.0
+Qwen3-VL-8B-Instruct-4bit,blank - full [side] [12 vs 24] (two-sided p),-0.074649375,-0.15624999999999997,0.0,0.06524533522315325
+Qwen3-VL-8B-Instruct-4bit,blank - full [missing] [28 vs 24] (two-sided p),0.024702500000000002,-0.06874999999999998,0.11875,0.6778086391424605
+Qwen3-VL-8B-Instruct-4bit,BELOW chance missing_v [blank-interlock] 19/160,-0.13125,,,5.084864075242715e-05
+Qwen3-VL-8B-Instruct-4bit,BELOW chance side_v [blank-interlock] 23/160,-0.10625000000000001,,,0.0013321171649153004

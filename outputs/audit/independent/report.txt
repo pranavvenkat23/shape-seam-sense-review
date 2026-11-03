@@ -1,0 +1,99 @@
+== integrity
+P2/Qwen3-VL-4B-Instruct-4bit.jsonl: 8002 records, 0 duplicate ids, 0 unknown ids, protocols {'P0': 8002}
+   strict re-parse agrees with logged parse on 7282/7282
+P2/Qwen3-VL-8B-Instruct-4bit.jsonl: 8002 records, 0 duplicate ids, 0 unknown ids, protocols {'P0': 3522, 'P1': 4480}
+   strict re-parse agrees with logged parse on 7282/7282
+P2/Qwen3.5-9B-4bit.jsonl: 8002 records, 0 duplicate ids, 0 unknown ids, protocols {'P0': 8002}
+   strict re-parse agrees with logged parse on 7282/7282
+P2/gemma-4-12B-it-4bit.jsonl: 8002 records, 0 duplicate ids, 0 unknown ids, protocols {'P0': 2802, 'P1': 5200}
+   strict re-parse agrees with logged parse on 7281/7282
+probe_nbr/Qwen3-VL-4B-Instruct-4bit.jsonl: 588 records, 0 duplicate ids, 0 unknown ids, protocols {'P0': 588}
+   strict re-parse agrees with logged parse on 588/588
+probe_nbr/Qwen3-VL-8B-Instruct-4bit.jsonl: 588 records, 0 duplicate ids, 0 unknown ids, protocols {'P0': 588}
+   strict re-parse agrees with logged parse on 588/588
+probe_nbr/Qwen3.5-9B-4bit.jsonl: 588 records, 0 duplicate ids, 0 unknown ids, protocols {'P0': 588}
+   strict re-parse agrees with logged parse on 588/588
+probe_nbr/gemma-4-12B-it-4bit.jsonl: 588 records, 0 duplicate ids, 0 unknown ids, protocols {'P0': 588}
+   strict re-parse agrees with logged parse on 588/588
+gemini/extra_complete_3.8flash_low.jsonl: 640 records, 0 duplicate ids, 0 unknown ids
+gemini/extra_grid_3.8flash_low.jsonl: 80 records, 0 duplicate ids, 0 unknown ids
+gemini/extra_missing_ext_3.8flash_low.jsonl: 320 records, 0 duplicate ids, 0 unknown ids
+gemini/extra_missing_v_3.8flash_low.jsonl: 160 records, 0 duplicate ids, 0 unknown ids
+gemini/extra_orient_3.8flash_low.jsonl: 320 records, 0 duplicate ids, 0 unknown ids
+gemini/extra_probes_3.8flash_low.jsonl: 616 records, 0 duplicate ids, 0 unknown ids
+gemini/main_3.8flash_low.jsonl: 720 records, 0 duplicate ids, 0 unknown ids
+gemini: independent final-answer parse agrees with parse_final on 2772/2776
+== coverage (local models should answer the same item set)
+   Qwen3-VL-4B-Instruct-4bit: 7282 main MC items, same set as first model: True
+   Qwen3-VL-8B-Instruct-4bit: 7282 main MC items, same set as first model: True
+   Qwen3.5-9B-4bit: 7282 main MC items, same set as first model: True
+   gemma-4-12B-it-4bit: 7282 main MC items, same set as first model: True
+== local headline cells (calibrated / text)
+Qwen3-VL-4B-Instruct-4bit: missing/interlock=0.325/0.294(n=160); missing/blank=0.375/0.325(n=160); side/interlock=0.269/0.225(n=160); missing_rand/interlock=0.456/0.362(n=160); missing_v/interlock=0.700/0.463(n=160); missing_v/square=0.562/0.375(n=160); missing/square=0.194/0.188(n=160); probe/blank=0.784/0.713(n=320); probe_opt/blank=0.672/0.503(n=320); probe_hole/blank=0.524/0.548(n=294); probe_nbr/blank=0.490/0.463(n=294)
+Qwen3-VL-8B-Instruct-4bit: missing/interlock=0.275/0.250(n=160); missing/blank=0.300/0.287(n=160); side/interlock=0.275/0.231(n=160); missing_rand/interlock=0.388/0.294(n=160); missing_v/interlock=0.344/0.300(n=160); missing_v/square=0.412/0.300(n=160); missing/square=0.212/0.200(n=160); probe/blank=0.741/0.734(n=320); probe_opt/blank=0.709/0.694(n=320); probe_hole/blank=0.490/0.497(n=294); probe_nbr/blank=0.483/0.490(n=294)
+Qwen3.5-9B-4bit: missing/interlock=0.256/0.275(n=160); missing/blank=0.287/0.306(n=160); side/interlock=0.206/0.269(n=160); missing_rand/interlock=0.444/0.388(n=160); missing_v/interlock=0.369/0.350(n=160); missing_v/square=0.481/0.475(n=160); missing/square=0.244/0.212(n=160); probe/blank=1.000/0.963(n=320); probe_opt/blank=0.809/0.684(n=320); probe_hole/blank=0.612/0.633(n=294); probe_nbr/blank=0.585/0.517(n=294)
+gemma-4-12B-it-4bit: missing/interlock=0.300/0.306(n=160); missing/blank=0.400/0.344(n=160); side/interlock=0.237/0.188(n=160); missing_rand/interlock=0.406/0.369(n=160); missing_v/interlock=0.794/0.656(n=160); missing_v/square=0.662/0.600(n=160); missing/square=0.237/0.256(n=160); probe/blank=0.994/0.984(n=320); probe_opt/blank=0.800/0.759(n=320); probe_hole/blank=0.551/0.490(n=294); probe_nbr/blank=0.480/0.524(n=294)
+== local paired contrasts (calibrated): P6, P8, square-piece verification
+   Qwen3-VL-4B-Instruct-4bit P6 rand-matched [cal]: est +0.131 [+0.044,+0.219] 37 vs 16, p1=0.0027, n=160
+   Qwen3-VL-4B-Instruct-4bit P6 rand-matched [text]: est +0.069 [+0.006,+0.138] 23 vs 12, p1=0.0448, n=160
+   Qwen3-VL-4B-Instruct-4bit P8 v-missing full [cal]: est +0.375 [+0.269,+0.475] 72 vs 12, p1=0.0000, n=160
+   Qwen3-VL-4B-Instruct-4bit P8 v-missing full [text]: est +0.169 [+0.075,+0.263] 45 vs 18, p1=0.0004, n=160
+   Qwen3-VL-4B-Instruct-4bit v-missing square [cal]: est +0.369 [+0.263,+0.475] 73 vs 14, p1=0.0000, n=160
+   Qwen3-VL-4B-Instruct-4bit v-missing square [text]: est +0.188 [+0.100,+0.275] 40 vs 10, p1=0.0000, n=160
+   Qwen3-VL-8B-Instruct-4bit P6 rand-matched [cal]: est +0.113 [+0.031,+0.200] 36 vs 18, p1=0.0099, n=160
+   Qwen3-VL-8B-Instruct-4bit P6 rand-matched [text]: est +0.044 [-0.037,+0.125] 22 vs 15, p1=0.1620, n=160
+   Qwen3-VL-8B-Instruct-4bit P8 v-missing full [cal]: est +0.069 [-0.056,+0.194] 47 vs 36, p1=0.1361, n=160
+   Qwen3-VL-8B-Instruct-4bit P8 v-missing full [text]: est +0.050 [-0.050,+0.156] 33 vs 25, p1=0.1791, n=160
+   Qwen3-VL-8B-Instruct-4bit v-missing square [cal]: est +0.200 [+0.087,+0.312] 52 vs 20, p1=0.0001, n=160
+   Qwen3-VL-8B-Instruct-4bit v-missing square [text]: est +0.100 [+0.000,+0.200] 33 vs 17, p1=0.0164, n=160
+   Qwen3.5-9B-4bit P6 rand-matched [cal]: est +0.188 [+0.106,+0.269] 38 vs 8, p1=0.0000, n=160
+   Qwen3.5-9B-4bit P6 rand-matched [text]: est +0.113 [+0.031,+0.194] 29 vs 11, p1=0.0032, n=160
+   Qwen3.5-9B-4bit P8 v-missing full [cal]: est +0.113 [+0.006,+0.212] 45 vs 27, p1=0.0222, n=160
+   Qwen3.5-9B-4bit P8 v-missing full [text]: est +0.075 [-0.019,+0.169] 30 vs 18, p1=0.0557, n=160
+   Qwen3.5-9B-4bit v-missing square [cal]: est +0.237 [+0.119,+0.356] 57 vs 19, p1=0.0000, n=160
+   Qwen3.5-9B-4bit v-missing square [text]: est +0.263 [+0.169,+0.356] 54 vs 12, p1=0.0000, n=160
+   gemma-4-12B-it-4bit P6 rand-matched [cal]: est +0.106 [+0.006,+0.206] 35 vs 18, p1=0.0135, n=160
+   gemma-4-12B-it-4bit P6 rand-matched [text]: est +0.062 [-0.019,+0.144] 22 vs 12, p1=0.0607, n=160
+   gemma-4-12B-it-4bit P8 v-missing full [cal]: est +0.494 [+0.388,+0.600] 86 vs 7, p1=0.0000, n=160
+   gemma-4-12B-it-4bit P8 v-missing full [text]: est +0.350 [+0.263,+0.438] 60 vs 4, p1=0.0000, n=160
+   gemma-4-12B-it-4bit v-missing square [cal]: est +0.425 [+0.325,+0.525] 78 vs 10, p1=0.0000, n=160
+   gemma-4-12B-it-4bit v-missing square [text]: est +0.344 [+0.263,+0.425] 59 vs 4, p1=0.0000, n=160
+== Gemini (independent parse; parse_final in brackets)
+   missing interlock-intact-upright: 0.856 [0.856] n=160
+   missing blank-interlock: 0.944 [0.944] n=160
+   missing square-intact-upright: 0.562 [0.562] n=160
+   missing interlock-eroded-upright: 0.681 [0.681] n=160
+   missing square-eroded-upright: 0.412 [0.412] n=160
+   missing square-eroded-rotated: 0.469 [0.463] n=160
+   side interlock-intact-upright: 0.825 [0.825] n=160
+   side blank-interlock: 0.831 [0.831] n=160
+   side square-intact-upright: 0.650 [0.650] n=160
+   side interlock-eroded-upright: 0.531 [0.531] n=160
+   side square-eroded-upright: 0.494 [0.494] n=160
+   side square-eroded-rotated: 0.512 [0.512] n=160
+   [text] shape removed (full-sqi): +0.294 [+0.206,+0.388] 59 vs 12, n=160
+   [text] shape removed side: +0.175 [+0.081,+0.269] 44 vs 16, n=160
+   [text] content removed (full-blank): -0.087 [-0.150,-0.025] 7 vs 21, n=160
+   [text] content removed side: -0.006 [-0.081,+0.069] 17 vs 18, n=160
+   [text] seams degraded (sqi-sqe): +0.150 [+0.044,+0.250] 43 vs 19, n=160
+   [text] seams degraded side: +0.156 [+0.081,+0.231] 34 vs 9, n=160
+   [text] P3 missing (ile-sqe): +0.269 [+0.150,+0.381] 61 vs 18, n=160
+   [text] P3 side: +0.037 [-0.056,+0.138] 33 vs 27, n=160
+   [text] rotation missing nat+oct: +0.013 [-0.175,+0.200] 21 vs 20, n=80
+   [text] rotation side nat+oct: -0.062 [-0.188,+0.062] 14 vs 19, n=80
+   [text] P8 v-missing: +0.125 [+0.050,+0.200] 10 vs 0, n=80
+   [text] P6 rand-matched: +0.050 [-0.013,+0.113] 7 vs 3, n=80
+   [text_pf] shape removed (full-sqi): +0.294 [+0.206,+0.388] 59 vs 12, n=160
+   [text_pf] shape removed side: +0.175 [+0.081,+0.269] 44 vs 16, n=160
+   [text_pf] content removed (full-blank): -0.087 [-0.150,-0.025] 7 vs 21, n=160
+   [text_pf] content removed side: -0.006 [-0.081,+0.069] 17 vs 18, n=160
+   [text_pf] seams degraded (sqi-sqe): +0.150 [+0.044,+0.250] 43 vs 19, n=160
+   [text_pf] seams degraded side: +0.156 [+0.081,+0.231] 34 vs 9, n=160
+   [text_pf] P3 missing (ile-sqe): +0.269 [+0.156,+0.381] 61 vs 18, n=160
+   [text_pf] P3 side: +0.037 [-0.062,+0.131] 33 vs 27, n=160
+   [text_pf] rotation missing nat+oct: +0.013 [-0.163,+0.200] 21 vs 20, n=80
+   [text_pf] rotation side nat+oct: -0.062 [-0.188,+0.062] 14 vs 19, n=80
+   [text_pf] P8 v-missing: +0.125 [+0.062,+0.212] 10 vs 0, n=80
+   [text_pf] P6 rand-matched: +0.050 [-0.013,+0.125] 7 vs 3, n=80
+   P1 seam loss - shape loss [missing]: -0.119 [-0.237,+0.000] crops=80
+   P1 seam loss - shape loss [side]: +0.119 [+0.019,+0.212] crops=80

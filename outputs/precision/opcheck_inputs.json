@@ -1,0 +1,13 @@
+{
+ "items": 2028,
+ "input_mismatches": 0,
+ "mismatch_ids": [],
+ "option_token_ids_identical": true,
+ "choice_sets": 4,
+ "image_tokens_after_merge": [
+  64,
+  120,
+  660,
+  960
+ ]
+}

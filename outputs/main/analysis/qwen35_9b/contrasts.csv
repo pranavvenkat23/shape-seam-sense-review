@@ -1,0 +1,20 @@
+model,contrast,est,lo,hi,p,p_holm
+Qwen3.5-9B-4bit,P1 seam>shape [side],0.036725,-0.05624999999999997,0.125,0.2262,1.0
+Qwen3.5-9B-4bit,P2 shape-only acc [side] (claim if hi < .35),0.225,0.1625,0.29375,,
+Qwen3.5-9B-4bit,P3 shape gain when eroded [side] (claim if hi <= .10),-0.100059375,-0.19999999999999998,0.0,,
+Qwen3.5-9B-4bit,"P4 rotation cost [side,natural]",-0.02605,-0.22500000000000003,0.175,0.6418,1.0
+Qwen3.5-9B-4bit,"P4 rotation cost [side,histology]",0.09794749999999999,-0.09999999999999998,0.275,0.1858,1.0
+Qwen3.5-9B-4bit,"P4 rotation cost [side,oct]",0.20113499999999998,0.04999999999999999,0.375,0.0098,0.10779999999999999
+Qwen3.5-9B-4bit,"P4 rotation cost [side,fluorescence]",-0.025629999999999997,-0.2,0.15,0.6649,1.0
+Qwen3.5-9B-4bit,P1 seam>shape [missing],0.06880874999999999,-0.03125,0.16874999999999998,0.0968,0.7744
+Qwen3.5-9B-4bit,P2 shape-only acc [missing] (claim if hi < .35),0.2875,0.2125,0.36875,,
+Qwen3.5-9B-4bit,P3 shape gain when eroded [missing] (claim if hi <= .10),-0.0376625,-0.11875000000000001,0.04375000000000001,,
+Qwen3.5-9B-4bit,"P4 rotation cost [missing,natural]",-0.0746125,-0.2,0.05000000000000002,0.9144,1.0
+Qwen3.5-9B-4bit,"P4 rotation cost [missing,histology]",0.024685,-0.05000000000000002,0.1,0.3903,1.0
+Qwen3.5-9B-4bit,"P4 rotation cost [missing,oct]",-0.0480025,-0.22499999999999998,0.14999999999999997,0.7506,1.0
+Qwen3.5-9B-4bit,"P4 rotation cost [missing,fluorescence]",0.1506175,-0.025000000000000022,0.325,0.0723,0.6507000000000001
+Qwen3.5-9B-4bit,P5 cal - text accuracy [side],-0.009027777777777773,,,,
+Qwen3.5-9B-4bit,P6 missing_rand > missing (full cue) [38 vs 8],0.1875,,,4.623849960694315e-06,5.548619952833178e-05
+Qwen3.5-9B-4bit,P7 in-context probe_opt (shape-only image),0.809375,0.765625,0.85,,
+Qwen3.5-9B-4bit,P7 in-context probe_hole (shape-only image),0.6122448979591837,0.5559119152046784,0.668918918918919,,
+Qwen3.5-9B-4bit,P8 missing_v > missing (full cue) [45 vs 27],0.11250000000000004,,,0.022185460004012846,0.22185460004012847

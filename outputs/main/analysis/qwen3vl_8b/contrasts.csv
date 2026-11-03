@@ -1,0 +1,20 @@
+model,contrast,est,lo,hi,p,p_holm
+Qwen3-VL-8B-Instruct-4bit,P1 seam>shape [side],0.01169,-0.0875,0.11249999999999999,0.4383,1.0
+Qwen3-VL-8B-Instruct-4bit,P2 shape-only acc [side] (claim if hi < .35),0.2,0.1375,0.26875,,
+Qwen3-VL-8B-Instruct-4bit,P3 shape gain when eroded [side] (claim if hi <= .10),0.024585,-0.06874999999999998,0.11250000000000004,,
+Qwen3-VL-8B-Instruct-4bit,"P4 rotation cost [side,natural]",-0.0254375,-0.2,0.175,0.6599,1.0
+Qwen3-VL-8B-Instruct-4bit,"P4 rotation cost [side,histology]",0.19957249999999999,0.024999999999999994,0.375,0.0154,0.1694
+Qwen3-VL-8B-Instruct-4bit,"P4 rotation cost [side,oct]",0.12525250000000002,-0.07499999999999996,0.3,0.1113,1.0
+Qwen3-VL-8B-Instruct-4bit,"P4 rotation cost [side,fluorescence]",-0.12449499999999998,-0.32499999999999996,0.07500000000000001,0.916,1.0
+Qwen3-VL-8B-Instruct-4bit,P1 seam>shape [missing],-0.030811875,-0.13124999999999998,0.06875,0.7506,1.0
+Qwen3-VL-8B-Instruct-4bit,P2 shape-only acc [missing] (claim if hi < .35),0.3,0.23125,0.375,,
+Qwen3-VL-8B-Instruct-4bit,P3 shape gain when eroded [missing] (claim if hi <= .10),0.037069375,-0.0625,0.13749999999999998,,
+Qwen3-VL-8B-Instruct-4bit,"P4 rotation cost [missing,natural]",-0.075075,-0.275,0.14999999999999997,0.7958,1.0
+Qwen3-VL-8B-Instruct-4bit,"P4 rotation cost [missing,histology]",-0.0256825,-0.17500000000000002,0.15,0.6919,1.0
+Qwen3-VL-8B-Instruct-4bit,"P4 rotation cost [missing,oct]",-0.0503,-0.3,0.19999999999999996,0.6992,1.0
+Qwen3-VL-8B-Instruct-4bit,"P4 rotation cost [missing,fluorescence]",-0.001045,-0.175,0.175,0.5722,1.0
+Qwen3-VL-8B-Instruct-4bit,P5 cal - text accuracy [side],0.021527777777777785,,,,
+Qwen3-VL-8B-Instruct-4bit,P6 missing_rand > missing (full cue) [36 vs 18],0.11249999999999999,,,0.00991716336403414,0.11900596036840967
+Qwen3-VL-8B-Instruct-4bit,P7 in-context probe_opt (shape-only image),0.709375,0.6625,0.759375,,
+Qwen3-VL-8B-Instruct-4bit,P7 in-context probe_hole (shape-only image),0.4897959183673469,0.43278688524590164,0.5460750853242321,,
+Qwen3-VL-8B-Instruct-4bit,P8 missing_v > missing (full cue) [47 vs 36],0.06874999999999998,,,0.136134472986024,1.0

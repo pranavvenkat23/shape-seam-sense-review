@@ -1,0 +1,159 @@
+{
+ "label": "gpt-5.5",
+ "n_records": 640,
+ "unparsed": 0,
+ "incomplete": 0,
+ "mean_reasoning_tokens": 1014.5625,
+ "cells": {
+  "interlock-intact-upright": {
+   "n": 160,
+   "acc": 0.6375,
+   "lo": 0.55,
+   "hi": 0.71875,
+   "gate_p": 5.655506192865553e-25,
+   "gate_passed": true
+  },
+  "blank-interlock": {
+   "n": 160,
+   "acc": 0.675,
+   "lo": 0.6,
+   "hi": 0.74375
+  },
+  "square-intact-upright": {
+   "n": 160,
+   "acc": 0.5125,
+   "lo": 0.43125,
+   "hi": 0.59375
+  },
+  "square-eroded-upright": {
+   "n": 160,
+   "acc": 0.36875,
+   "lo": 0.2875,
+   "hi": 0.45625
+  }
+ },
+ "contrasts": [
+  {
+   "contrast": "shape removed: full - square-intact",
+   "n": 160,
+   "est": 0.125,
+   "lo": 0.0,
+   "hi": 0.25625,
+   "n10": 56,
+   "n01": 36,
+   "p": 0.047011561644854,
+   "p_holm": 0.094023123289708,
+   "verdict": "inconclusive"
+  },
+  {
+   "contrast": "content removed: full - blank",
+   "n": 160,
+   "est": -0.0375,
+   "lo": -0.13125,
+   "hi": 0.05625,
+   "n10": 24,
+   "n01": 30,
+   "p": 0.4966174353179338,
+   "p_holm": 0.4966174353179338,
+   "verdict": "inconclusive"
+  },
+  {
+   "contrast": "seams degraded without shape: square-intact - square-eroded",
+   "n": 160,
+   "est": 0.14375,
+   "lo": 0.04375,
+   "hi": 0.24375,
+   "n10": 45,
+   "n01": 22,
+   "p": 0.006741447363103126,
+   "p_holm": 0.02174369951026512,
+   "verdict": "effect"
+  },
+  {
+   "contrast": "shape alone vs content alone: blank - square-intact",
+   "n": 160,
+   "est": 0.1625,
+   "lo": 0.05625,
+   "hi": 0.26875,
+   "n10": 54,
+   "n01": 28,
+   "p": 0.00543592487756628,
+   "p_holm": 0.02174369951026512,
+   "verdict": "effect"
+  }
+ ],
+ "by_domain": {
+  "interlock-intact-upright": {
+   "natural": [
+    0.7,
+    40
+   ],
+   "histology": [
+    0.6,
+    40
+   ],
+   "oct": [
+    0.7,
+    40
+   ],
+   "fluorescence": [
+    0.55,
+    40
+   ]
+  },
+  "blank-interlock": {
+   "natural": [
+    0.7,
+    40
+   ],
+   "histology": [
+    0.625,
+    40
+   ],
+   "oct": [
+    0.675,
+    40
+   ],
+   "fluorescence": [
+    0.7,
+    40
+   ]
+  },
+  "square-intact-upright": {
+   "natural": [
+    0.5,
+    40
+   ],
+   "histology": [
+    0.45,
+    40
+   ],
+   "oct": [
+    0.55,
+    40
+   ],
+   "fluorescence": [
+    0.55,
+    40
+   ]
+  },
+  "square-eroded-upright": {
+   "natural": [
+    0.35,
+    40
+   ],
+   "histology": [
+    0.325,
+    40
+   ],
+   "oct": [
+    0.525,
+    40
+   ],
+   "fluorescence": [
+    0.275,
+    40
+   ]
+  }
+ }
+}

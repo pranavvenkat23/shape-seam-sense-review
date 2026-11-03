@@ -1,0 +1,13 @@
+task,hi,lo,domains,n,acc_hi,acc_lo,diff,ci_lo,ci_hi,n10,n01,p_two
+missing,interlock-intact-upright,square-intact-upright,all,160,0.85625,0.5625,0.29375,0.2,0.38125,59,12,1.3477668518977772e-08
+missing,square-intact-upright,square-eroded-upright,all,160,0.5625,0.4125,0.15,0.04375,0.25625,43,19,0.0031560602510210594
+missing,blank-interlock,interlock-intact-upright,all,160,0.94375,0.85625,0.0875,0.025,0.15,21,7,0.012540951371192932
+missing,square-eroded-upright,square-eroded-rotated,natural+oct,80,0.525,0.5125,0.0125,-0.1625,0.2,21,20,1.0
+missing,square-eroded-upright,square-eroded-rotated,all,160,0.4125,0.4625,-0.05,-0.1625,0.0625,33,41,0.4159851975073046
+side,interlock-intact-upright,square-intact-upright,all,160,0.825,0.65,0.175,0.08125,0.26875,44,16,0.00039404324272610154
+side,square-intact-upright,square-eroded-upright,all,160,0.65,0.49375,0.15625,0.08125,0.23125,34,9,0.00017015517460094998
+side,blank-interlock,interlock-intact-upright,all,160,0.83125,0.825,0.00625,-0.06875,0.0875,18,17,1.0
+side,square-eroded-upright,square-eroded-rotated,natural+oct,80,0.5375,0.6,-0.0625,-0.1875,0.0625,14,19,0.48685024166479707
+side,square-eroded-upright,square-eroded-rotated,all,160,0.49375,0.5125,-0.01875,-0.125,0.0875,37,40,0.8198929037490488
+missing+side,square-eroded-upright,square-eroded-rotated,natural+oct,160,0.53125,0.55625,-0.025,-0.13125,0.08125,35,39,
+missing+side,square-eroded-upright,square-eroded-rotated,all,320,0.453125,0.4875,-0.034375,-0.10625,0.034375,70,81,

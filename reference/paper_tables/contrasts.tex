@@ -1,0 +1,34 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+ & Contrast & Qwen3-VL-4B & Qwen3-VL-8B & Qwen3.5-9B & Gemma-4-12B & Gemini (ref.) \\
+\midrule
+P1 & seam loss $-$ shape loss, \task{side} & $-$0.06 (1.000) & 0.01 (1.000) & 0.04 (1.000) & 0.05 (1.000) & 0.12 (.122) \\
+P2 & shape-only accuracy, \task{side} & 0.27 [0.21, 0.34] & 0.20 [0.14, 0.27] & 0.23 [0.16, 0.29] & 0.19 [0.14, 0.25] & 0.83 [0.78, 0.89] \\
+P3 & shape gain, eroded seams, \task{side} & 0.01 [$-$0.07, 0.10] & 0.02 [$-$0.07, 0.11] & $-$0.10 [$-$0.20, 0.00] & $-$0.07 [$-$0.16, 0.01] & 0.04 [$-$0.06, 0.13] \\
+P4 & rotation cost, \task{side}, natural & $-$0.03 (1.000) & $-$0.03 (1.000) & $-$0.03 (1.000) & $-$0.08 (1.000) & $-$0.02 (1.000) \\
+ & rotation cost, \task{side}, histology & $-$0.10 (1.000) & 0.20 (.169) & 0.10 (1.000) & 0.05 (1.000) & $-$0.05 (1.000) \\
+ & rotation cost, \task{side}, oct & 0.10 (1.000) & 0.13 (1.000) & 0.20 (.108) & 0.05 (1.000) & $-$0.10 (1.000) \\
+ & rotation cost, \task{side}, fluorescence & 0.05 (1.000) & $-$0.12 (1.000) & $-$0.03 (1.000) & 0.02 (1.000) & 0.10 (1.000) \\
+P1 & seam loss $-$ shape loss, \task{missing} & $-$0.03 (1.000) & $-$0.03 (1.000) & 0.07 (.774) & 0.03 (1.000) & $-$0.12 (1.000) \\
+P2 & shape-only accuracy, \task{missing} & 0.38 [0.30, 0.46] & 0.30 [0.23, 0.38] & 0.29 [0.21, 0.37] & 0.40 [0.33, 0.47] & 0.94 [0.91, 0.97] \\
+P3 & shape gain, eroded seams, \task{missing} & 0.02 [$-$0.06, 0.11] & 0.04 [$-$0.06, 0.14] & $-$0.04 [$-$0.12, 0.04] & $-$0.02 [$-$0.11, 0.06] & 0.27 [0.16, 0.38] \\
+P4 & rotation cost, \task{missing}, natural & 0.03 (1.000) & $-$0.08 (1.000) & $-$0.07 (1.000) & 0.07 (1.000) & 0.02 (1.000) \\
+ & rotation cost, \task{missing}, histology & $-$0.08 (1.000) & $-$0.03 (1.000) & 0.02 (1.000) & $-$0.05 (1.000) & $-$0.10 (1.000) \\
+ & rotation cost, \task{missing}, oct & 0.10 (1.000) & $-$0.05 (1.000) & $-$0.05 (1.000) & $-$0.10 (1.000) & 0.00 (1.000) \\
+ & rotation cost, \task{missing}, fluorescence & 0.00 (1.000) & $-$0.00 (1.000) & 0.15 (.651) & 0.10 (1.000) & $-$0.13 (1.000) \\
+\midrule
+P5 & calibrated $-$ text acc., \task{side} & 0.01 & 0.02 & $-$0.01 & 0.03 & -- \\
+\midrule
+P6 & \task{missing-rand} $-$ \task{missing}, full cue & 0.13 (.030) & 0.11 (.119) & 0.19 ($<$.001) & 0.11 (.149) & 0.05 (1.000) \\
+P7 & option probe (shape only), \task{missing} image & 0.67 [0.62, 0.72] & 0.71 [0.66, 0.76] & 0.81 [0.77, 0.85] & 0.80 [0.76, 0.84] & 1.00 [1.00, 1.00] \\
+ & hole probe (shape only), \task{missing} image & 0.52 [0.46, 0.59] & 0.49 [0.43, 0.55] & 0.61 [0.56, 0.67] & 0.55 [0.49, 0.61] & 0.97 [0.95, 0.99] \\
+P8 & \task{missing-v} $-$ \task{missing}, full cue & 0.37 ($<$.001) & 0.07 (1.000) & 0.11 (.222) & 0.49 ($<$.001) & 0.12 (.012) \\
+\bottomrule
+\end{tabular}
+\caption{All pre-registered contrasts. Tested contrasts: estimate ($p_\text{Holm}$; exact one-sided McNemar for P6 and P8, one-sided cluster bootstrap otherwise, Holm within model). Threshold criteria (P2, P3, P7): estimate [95\% cluster-bootstrap CI over crops]. Local models: calibrated accuracy under the format rule; all four fail the full-cue check, so their P1--P5 rows are reported without interpretation. Gemini: text accuracy under its own protocol on 80 crops (P6, P8: 80 paired items on 40 crops), not comparable to the local columns.}
+\label{tab:contrasts}
+\end{table*}

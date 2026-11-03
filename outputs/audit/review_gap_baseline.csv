@@ -1,0 +1,5 @@
+task,seam,gap,overlap,both
+missing_v,eroded,0.36875,0.8510416666666666,0.46875
+missing_v,intact,1.0,0.990625,1.0
+side_v,eroded,0.25,0.4536458333333333,0.30625
+side_v,intact,0.6822916666666667,0.675,0.94375

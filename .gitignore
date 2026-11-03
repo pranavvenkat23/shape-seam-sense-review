@@ -1,0 +1,10 @@
+# local environment and regenerated files (not part of the artifact)
+.venv/
+__pycache__/
+paper/
+data/items/main/img/
+data/items/main_rebuilt/
+data/raw/*
+!data/raw/bbbc039/
+data/raw/bbbc039/*
+!data/raw/bbbc039/sha256.txt
