@@ -9,15 +9,24 @@ Usage: python scripts/make_figures.py fig1
 import sys
 from pathlib import Path
 
+import matplotlib.patheffects as patheffects
 import matplotlib.pyplot as plt
+from matplotlib.text import Text
 from PIL import Image
 
-# AAAI: no Type 3 fonts (TrueType is accepted) and figure text >= 9 pt as printed.
-# Figures are drawn at their printed width (column 3.3125 in) where possible;
-# fig1 is printed at 0.9 x its 7 in width, so its text is 10 pt.
+# AAAI: no Type 3 fonts, CID/Identity-H fonts converted to outlines (even in
+# figures), and figure text >= 9 pt as printed. Figures are drawn at their
+# printed width (column 3.3125 in) where possible; fig1 is printed at 0.9 x its
+# 7 in width, so its text is 10 pt.
 plt.rcParams.update({"pdf.fonttype": 42, "ps.fonttype": 42, "font.family": "sans-serif",
                      "font.sans-serif": ["Arial", "Liberation Sans", "DejaVu Sans"]})
 COLW = 3.3125
+
+
+def _outline_text(fig):
+    """Draw all text as vector outlines, so figure PDFs embed no fonts."""
+    for t in fig.findobj(Text):
+        t.set_path_effects([patheffects.Normal()])
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "paper" / "figures"
@@ -52,6 +61,7 @@ def fig1():
                 ax.set_ylabel(label, fontsize=10)
     fig.subplots_adjust(left=0.05, right=0.995, top=0.95, bottom=0.005, wspace=0.03, hspace=0.03)
     OUT.mkdir(parents=True, exist_ok=True)
+    _outline_text(fig)
     fig.savefig(OUT / "fig1_examples.pdf")
     fig.savefig(OUT / "fig1_examples.png", dpi=150)
 
@@ -72,6 +82,7 @@ def fig5():
         for sp in ax.spines.values():
             sp.set_color("#999999")
     fig.subplots_adjust(left=0.01, right=0.99, top=0.95, bottom=0.005, hspace=0.12)
+    _outline_text(fig)
     fig.savefig(OUT / "fig5_full_item.pdf")
     fig.savefig(OUT / "fig5_full_item.png", dpi=150)
 
@@ -280,6 +291,7 @@ def fig4():
 
 def _save(fig, name):
     OUT.mkdir(parents=True, exist_ok=True)
+    _outline_text(fig)
     fig.savefig(OUT / f"{name}.pdf")
     fig.savefig(OUT / f"{name}.png", dpi=200)
     plt.close(fig)
