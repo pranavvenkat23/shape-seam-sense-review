@@ -169,7 +169,7 @@ These are made for models that pass the full-cue above-chance check.
   side and missing in four conditions (full-cue, square-intact-upright,
   interlock-eroded-upright, blank) plus missing_rand at full cue, about 720
   items, about $3.6 at list price.
-- 2026-10-31. The Gemini plan was approved (~$3.60). It is running as
+- 2026-10-31. The Gemini plan (~$3.60) was started. It is running as
   outputs/gemini/main_3.8flash_low.jsonl, items in
   outputs/gemini/main_items.jsonl, ordered by priority (full-cue, then blank,
   square, eroded; missing_rand last within full cue), so a cap stop still
@@ -180,7 +180,7 @@ These are made for models that pass the full-cue above-chance check.
   items. Holm correction across the P1-P8 contrasts within each model.
   Domain-level results are secondary (about 40 missing items per domain x
   condition).
-- 2026-10-31. The API allowance was raised to $10. The Gemini plan is
+- 2026-10-31. The API budget was raised to $10. The Gemini plan is
   extended (same model and settings, same 40 crops) to complete all 720 main
   items, plus in-context probes (probe_opt, probe_hole; blank and full-cue;
   616 items) to test P7 in a frontier model, plus missing_v (full-cue and
@@ -188,7 +188,7 @@ These are made for models that pass the full-cue above-chance check.
   ≤ $9.48 including earlier spend). Gemini answers are parsed with
   parsing.parse_final (final stated answer), defined before any of these
   outputs were scored.
-- 2026-10-31 (~02:00). The API allowance was raised to $15 total (all
+- 2026-10-31 (~02:00). The API budget was raised to $15 total (all
   spend counts), with a target of staying under $14. The runner now enforces a
   global cap (run_gemini.py GLOBAL_BUDGET = 14, summed over every logged
   Gemini record plus outputs/gemini/untracked_spend.json), checked before
@@ -216,7 +216,7 @@ These are made for models that pass the full-cue above-chance check.
     missing_v vs missing in non-full-cue conditions, the
     isolated/option/hole probe gradient, and below-chance cells. They will be
     labelled exploratory in the paper.
-- 2026-10-31 (~17:15). The API allowance was raised to $20 total (all
+- 2026-10-31 (~17:15). The API budget was raised to $20 total (all
   spend counts; stay under ~$19). Runner global cap is now 18.9
   (run_gemini.GLOBAL_BUDGET). Spend at decision time: $12.47. Use of the extra
   budget, decided before any orientation-set (P3/P4) output was scored and
@@ -262,7 +262,7 @@ These are made for models that pass the full-cue above-chance check.
   prediction labels P1-P8; records and code keep the original labels.
 - 2026-11-01 (~09:00). **Second Gemini extension, fixed before any of its
   output exists; a deviation, reported in the paper.** The
-  total Gemini allowance was raised to $28 (runner global cap $27.00). Decided after all
+  total Gemini budget was raised to $28 (runner global cap $27.00). Decided after all
   results were known, to complete the design rather than to change any
   result: the 10-31 extension covered only four missing conditions on the
   other 40 main crops, so P3 and P4 rested on 40 crops (20 items per domain
@@ -299,3 +299,17 @@ These are made for models that pass the full-cue above-chance check.
   evaluation of GPT-5.5 as a second reference model was planned after all
   results were known. Its plan is frozen in prereg/EXPLORATORY_GPT55.md
   before any GPT-5.5 output exists; it is not part of this pre-registration.
+- 2026-11-03. **Deviation found in a pre-submission audit, after all results
+  were known; no analysis or decision changed.** The analysis plan says
+  "Paired contrasts by exact McNemar test on items", but
+  scripts/main_analysis.py (written before the main run) uses McNemar only for
+  P6 and P8 and gives P1 and P4 a one-sided crop-bootstrap p. The pre-registered
+  McNemar test for P1 and P4 (scripts/audit_prereg_tests.py →
+  outputs/audit/p1p4_mcnemar.csv, Holm over the same 12 tests per model)
+  changes no conclusion: Gemini P1 side p = 0.010, p_Holm = 0.11 (bootstrap
+  0.011, 0.12); Qwen3.5-9B P8 p_Holm 0.24 (0.22); no P4 test survives Holm.
+  The bootstrap values stay the reported ones; the paper states which test
+  each contrast uses and reports the McNemar values. The same script
+  recomputes the two borderline side items' parametric knob IoU (0.593,
+  0.598; below τ = 0.6, so they meet the acceptance rule) and the side
+  contrasts without them (changes ≤ 0.006 Gemini, ≤ 0.013 local models).

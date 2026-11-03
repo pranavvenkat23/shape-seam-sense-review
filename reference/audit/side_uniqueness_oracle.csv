@@ -1,0 +1,9 @@
+item,side,true_side,piece_a,piece_b,complementary,knob_iou
+natural|div2k/0868|side1|*,top,top,tab,blank,True,1.0
+natural|div2k/0868|side1|*,right,top,tab,blank,True,0.5932835820895522
+natural|div2k/0868|side1|*,bottom,top,tab,tab,False,0.5513654096228868
+natural|div2k/0868|side1|*,left,top,tab,tab,False,0.2320596458527493
+oct|oct/705|side1|*,top,top,blank,tab,True,1.0
+oct|oct/705|side1|*,right,top,tab,blank,True,0.36482084690553745
+oct|oct/705|side1|*,bottom,top,blank,blank,False,0.508724832214765
+oct|oct/705|side1|*,left,top,tab,blank,True,0.5977653631284916

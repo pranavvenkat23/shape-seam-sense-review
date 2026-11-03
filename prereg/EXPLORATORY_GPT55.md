@@ -50,7 +50,7 @@ Run in two stages, both through the Batch API:
   check applied to the other models: one-sided binomial test of text
   accuracy against 0.25, p < 0.01. If GPT-5.5 fails, stop and report it as
   failing the check (no cue contrasts interpreted).
-- Stage 2: the other 480 items, only if the gate is passed and the approved
+- Stage 2: the other 480 items, only if the gate is passed and the
   budget allows.
 
 ## Analysis (frozen; all exploratory)
@@ -84,11 +84,11 @@ Results are reported whatever their direction, including failure of the
 gate, in the paper (labelled exploratory) and in notes/RESEARCH_LOG.md.
 
 ## Budget
-Separate from the Gemini allowance. Pilot: hard cap $1 (within the existing
-authorization). Stages 1-2 only after a budget is approved based on the
-pilot. The runner books every submitted batch at its worst-case cost
-(max input and max output tokens per request) until its results are
-collected, so submitted-but-unfinished requests count against the cap.
+Separate from the Gemini budget. Pilot: hard cap $1. Stages 1-2 only after a
+budget is set based on the pilot. The runner books every submitted batch at
+its worst-case cost (max input and max output tokens per request) until its
+results are collected, so submitted-but-unfinished requests count against
+the cap.
 
 ## Change log
 - 2026-11-01 (~16:30): plan frozen.
@@ -101,7 +101,7 @@ collected, so submitted-but-unfinished requests count against the cap.
 - 2026-11-01 (~18:55): stage 1 done (160/160 completed, 0 failed, 0
   incomplete, 0 unparsed). Gate: full-cue text accuracy 0.637, one-sided
   binomial vs 0.25 p = 5.7e-25 -> passed. Stage 2 (480 items) launched under
-  the approved $25 cap. OpenAI spend after stage 1: $3.22 (incl. pilot).
+  a $25 cap. OpenAI spend after stage 1: $3.22 (incl. pilot).
 - 2026-11-01 (~21:05): stage 2 done (480/480; 640 total, 0 failed, 0
   incomplete, 0 unparsed; mean 1,015 reasoning tokens). Frozen analysis run
   unchanged (outputs/openai/analysis/gpt-5.5.json). Verdicts: shape removed

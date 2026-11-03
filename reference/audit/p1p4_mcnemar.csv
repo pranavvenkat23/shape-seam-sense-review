@@ -1,0 +1,61 @@
+model,metric,contrast,n10,n01,p_mcnemar,p_holm
+gemini-3.8-flash,acc_text,P1 seam>shape [side],40,21,0.01020735689981745,0.11228092589799196
+gemini-3.8-flash,acc_text,"P4 rotation cost [side,natural]",7,8,0.696380615234375,1.0
+gemini-3.8-flash,acc_text,"P4 rotation cost [side,histology]",9,11,0.7482776641845703,1.0
+gemini-3.8-flash,acc_text,"P4 rotation cost [side,oct]",7,11,0.8810577392578125,1.0
+gemini-3.8-flash,acc_text,"P4 rotation cost [side,fluorescence]",14,10,0.27062809467315674,1.0
+gemini-3.8-flash,acc_text,P1 seam>shape [missing],29,48,0.988983270617589,1.0
+gemini-3.8-flash,acc_text,"P4 rotation cost [missing,natural]",12,11,0.5,1.0
+gemini-3.8-flash,acc_text,"P4 rotation cost [missing,histology]",6,10,0.8949432373046875,1.0
+gemini-3.8-flash,acc_text,"P4 rotation cost [missing,oct]",9,9,0.5927352905273438,1.0
+gemini-3.8-flash,acc_text,"P4 rotation cost [missing,fluorescence]",6,11,0.9282684326171875,1.0
+gemini-3.8-flash,acc_text,P6 missing_rand > missing (full cue),7,3,0.171875,1.0
+gemini-3.8-flash,acc_text,P8 missing_v > missing (full cue),10,0,0.0009765625,0.01171875
+Qwen3-VL-4B-Instruct-4bit,acc_cal,P1 seam>shape [side],20,30,0.9405397737202819,1.0
+Qwen3-VL-4B-Instruct-4bit,acc_cal,"P4 rotation cost [side,natural]",9,10,0.6761970520019531,1.0
+Qwen3-VL-4B-Instruct-4bit,acc_cal,"P4 rotation cost [side,histology]",7,11,0.8810577392578125,1.0
+Qwen3-VL-4B-Instruct-4bit,acc_cal,"P4 rotation cost [side,oct]",9,5,0.21197509765625,1.0
+Qwen3-VL-4B-Instruct-4bit,acc_cal,"P4 rotation cost [side,fluorescence]",11,9,0.41190147399902344,1.0
+Qwen3-VL-4B-Instruct-4bit,acc_cal,P1 seam>shape [missing],24,29,0.7949486418126543,1.0
+Qwen3-VL-4B-Instruct-4bit,acc_cal,"P4 rotation cost [missing,natural]",4,3,0.5,1.0
+Qwen3-VL-4B-Instruct-4bit,acc_cal,"P4 rotation cost [missing,histology]",3,6,0.91015625,1.0
+Qwen3-VL-4B-Instruct-4bit,acc_cal,"P4 rotation cost [missing,oct]",10,6,0.2272491455078125,1.0
+Qwen3-VL-4B-Instruct-4bit,acc_cal,"P4 rotation cost [missing,fluorescence]",5,5,0.623046875,1.0
+Qwen3-VL-4B-Instruct-4bit,acc_cal,P6 missing_rand > missing (full cue),37,16,0.0027431724383800704,0.030174896822180775
+Qwen3-VL-4B-Instruct-4bit,acc_cal,P8 missing_v > missing (full cue),72,12,6.966142550754519e-12,8.359371060905422e-11
+Qwen3-VL-8B-Instruct-4bit,acc_cal,P1 seam>shape [side],32,30,0.44953815682642945,1.0
+Qwen3-VL-8B-Instruct-4bit,acc_cal,"P4 rotation cost [side,natural]",9,10,0.6761970520019531,1.0
+Qwen3-VL-8B-Instruct-4bit,acc_cal,"P4 rotation cost [side,histology]",11,3,0.0286865234375,0.3155517578125
+Qwen3-VL-8B-Instruct-4bit,acc_cal,"P4 rotation cost [side,oct]",12,7,0.1796417236328125,1.0
+Qwen3-VL-8B-Instruct-4bit,acc_cal,"P4 rotation cost [side,fluorescence]",5,10,0.940765380859375,1.0
+Qwen3-VL-8B-Instruct-4bit,acc_cal,P1 seam>shape [missing],24,29,0.7949486418126543,1.0
+Qwen3-VL-8B-Instruct-4bit,acc_cal,"P4 rotation cost [missing,natural]",8,11,0.8203582763671875,1.0
+Qwen3-VL-8B-Instruct-4bit,acc_cal,"P4 rotation cost [missing,histology]",4,5,0.74609375,1.0
+Qwen3-VL-8B-Instruct-4bit,acc_cal,"P4 rotation cost [missing,oct]",8,10,0.7596588134765625,1.0
+Qwen3-VL-8B-Instruct-4bit,acc_cal,"P4 rotation cost [missing,fluorescence]",5,5,0.623046875,1.0
+Qwen3-VL-8B-Instruct-4bit,acc_cal,P6 missing_rand > missing (full cue),36,18,0.00991716336403414,0.11900596036840967
+Qwen3-VL-8B-Instruct-4bit,acc_cal,P8 missing_v > missing (full cue),47,36,0.136134472986024,1.0
+Qwen3.5-9B-4bit,acc_cal,P1 seam>shape [side],31,25,0.25220188001141275,1.0
+Qwen3.5-9B-4bit,acc_cal,"P4 rotation cost [side,natural]",7,8,0.696380615234375,1.0
+Qwen3.5-9B-4bit,acc_cal,"P4 rotation cost [side,histology]",9,5,0.21197509765625,1.0
+Qwen3.5-9B-4bit,acc_cal,"P4 rotation cost [side,oct]",12,4,0.0384063720703125,0.384063720703125
+Qwen3.5-9B-4bit,acc_cal,"P4 rotation cost [side,fluorescence]",7,8,0.696380615234375,1.0
+Qwen3.5-9B-4bit,acc_cal,P1 seam>shape [missing],33,22,0.08850068238517905,0.7965061414666115
+Qwen3.5-9B-4bit,acc_cal,"P4 rotation cost [missing,natural]",3,6,0.91015625,1.0
+Qwen3.5-9B-4bit,acc_cal,"P4 rotation cost [missing,histology]",4,3,0.5,1.0
+Qwen3.5-9B-4bit,acc_cal,"P4 rotation cost [missing,oct]",6,8,0.78802490234375,1.0
+Qwen3.5-9B-4bit,acc_cal,"P4 rotation cost [missing,fluorescence]",11,5,0.1050567626953125,0.8404541015625
+Qwen3.5-9B-4bit,acc_cal,P6 missing_rand > missing (full cue),38,8,4.623849960694315e-06,5.548619952833178e-05
+Qwen3.5-9B-4bit,acc_cal,P8 missing_v > missing (full cue),45,27,0.022185460004012846,0.2440400600441413
+gemma-4-12B-it-4bit,acc_cal,P1 seam>shape [side],32,24,0.17484097649184238,1.0
+gemma-4-12B-it-4bit,acc_cal,"P4 rotation cost [side,natural]",5,8,0.8665771484375,1.0
+gemma-4-12B-it-4bit,acc_cal,"P4 rotation cost [side,histology]",8,6,0.395263671875,1.0
+gemma-4-12B-it-4bit,acc_cal,"P4 rotation cost [side,oct]",9,7,0.4018096923828125,1.0
+gemma-4-12B-it-4bit,acc_cal,"P4 rotation cost [side,fluorescence]",6,5,0.5,1.0
+gemma-4-12B-it-4bit,acc_cal,P1 seam>shape [missing],28,23,0.28792467386592335,1.0
+gemma-4-12B-it-4bit,acc_cal,"P4 rotation cost [missing,natural]",8,5,0.29052734375,1.0
+gemma-4-12B-it-4bit,acc_cal,"P4 rotation cost [missing,histology]",6,8,0.78802490234375,1.0
+gemma-4-12B-it-4bit,acc_cal,"P4 rotation cost [missing,oct]",7,11,0.8810577392578125,1.0
+gemma-4-12B-it-4bit,acc_cal,"P4 rotation cost [missing,fluorescence]",9,5,0.21197509765625,1.0
+gemma-4-12B-it-4bit,acc_cal,P6 missing_rand > missing (full cue),35,18,0.013504158826861179,0.14854574709547297
+gemma-4-12B-it-4bit,acc_cal,P8 missing_v > missing (full cue),86,7,1.039114653923442e-18,1.2469375847081303e-17

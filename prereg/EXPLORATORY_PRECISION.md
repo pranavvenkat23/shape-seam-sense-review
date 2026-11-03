@@ -133,8 +133,8 @@ does not show that precision changed accuracy".
   thresholds and existing outputs are unchanged.
 
 ## Cost
-$0 (local); one 8.88 GB download from Hugging Face (approved
-2026-11-02).
+$0 (local); one 8.88 GB download from Hugging Face
+(2026-11-02).
 
 ## Change log
 - 2026-11-02 14:10 EST: frozen (replaces the unfrozen draft of the same day:

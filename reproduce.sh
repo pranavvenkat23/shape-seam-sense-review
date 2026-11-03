@@ -56,6 +56,9 @@ $PY scripts/analyze_precision.py > /dev/null
 echo "== independent recomputation (does not use the analysis code)"
 $PY scripts/independent_audit.py > /dev/null
 
+echo "== pre-registered test for P1/P4 and side-item uniqueness sensitivity"
+$PY scripts/audit_prereg_tests.py > /dev/null
+
 echo "== tables and figures -> paper/"
 mkdir -p paper/tables paper/figures
 $PY scripts/make_tables.py > /dev/null

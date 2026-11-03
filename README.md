@@ -22,10 +22,11 @@ the elicitation-protocol assignment, the pre-registered and exploratory
 analyses for the four local models, the Gemini reference (all 80 crops and
 the original 40), the neighbour-side probe control, the exploratory GPT-5.5
 evaluation, the exploratory full-precision check of Qwen3-VL-4B, and an independent recomputation that does not use the analysis
-code. It then writes the paper's Tables 4-7 to `paper/tables/` and Figures 2,
+code, and the pre-registered McNemar test for P1/P4 with the side-item
+uniqueness check. It then writes the paper's Tables 4-7 to `paper/tables/` and Figures 2,
 3 and 4 to `paper/figures/`, and compares every regenerated output with
 `reference/` (the outputs behind the paper). It should end with
-`37/37 outputs match reference/`. Runtime is under a minute on a laptop.
+`40/40 outputs match reference/`. Runtime is under a minute on a laptop.
 
 Some inputs to the tables and figures come from checks that need the item
 images (colour-histogram baseline, tab/blank parity reference, the audit's
