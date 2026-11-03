@@ -249,10 +249,12 @@ def fig4():
         xs, ys = [], []
         for j, (task, _) in enumerate(steps):
             r = d[(d.model == m[0]) & (d.task == task) & (d.condition == cond)]
+            x = j + (i - (len(ms) - 1) / 2) * 0.1
             if len(r):
-                x = j + (i - (len(ms) - 1) / 2) * 0.1
                 _dot(ax, x, r.iloc[0], m)
                 xs.append(x), ys.append(r.iloc[0].acc)
+            else:                        # step not run for this model: break the line
+                xs.append(x), ys.append(np.nan)
         ax.plot(xs, ys, color=m[2], linewidth=0.8, alpha=0.6)
     for j, (task, _) in enumerate(steps):
         ch = CHANCE.get(task, .25)
