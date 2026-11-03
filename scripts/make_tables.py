@@ -99,8 +99,9 @@ def main():
             df = pd.concat([df[~p3], orig[orig.contrast.str.startswith("P3")]])
         for _, r in df[df.model == key].iterrows():
             table.setdefault(label(r.contrast), {})[key] = cell(r, key)
-    cols = "ll" + "c" * len(MODELS)
-    lines = [r"\begin{table*}[t]", r"\centering", r"\scriptsize",
+    # AAAI: tables 10 pt, 9 pt if necessary; long contrast labels wrap (left-aligned)
+    cols = "lp{3.6cm}" + "c" * len(MODELS)
+    lines = [r"\begin{table*}[t]", r"\centering", r"\small",
              r"\setlength{\tabcolsep}{3pt}",
              rf"\begin{{tabular}}{{@{{}}{cols}@{{}}}}", r"\toprule",
              " & ".join(["", "Contrast"] + [n for _, n in MODELS]) + r" \\",
@@ -111,8 +112,8 @@ def main():
             lines.append(r"\midrule")
         name = pred if pred != prev else ""
         prev = pred
-        lines.append(" & ".join([name, f"{what}, {where}"]
-                                + [cells.get(k, "--") for k, _ in MODELS]) + r" \\")
+        lines.append(" & ".join([name, rf"\raggedright {what}, {where}"]
+                                + [cells.get(k, "--") for k, _ in MODELS]) + r" \tabularnewline")
     gem_note = (r"Gemini: text accuracy under its own protocol on 80 crops (P6, P8: 80 paired "
                 r"items on 40 crops), not comparable to the local columns.}" if FULL80.exists() else
                 r"Gemini: text accuracy under its own protocol on 40--80 crops, not "
@@ -150,7 +151,7 @@ def cal_vs_text():
         n = n.pivot_table(index=["model", "condition"], columns="metric", values="probe_nbr").reset_index()
         d = pd.concat([d, n.assign(task="probe_nbr")], ignore_index=True)
     local = MODELS[:4]
-    lines = [r"\begin{table}[!t]", r"\centering", r"\scriptsize", r"\setlength{\tabcolsep}{2.5pt}",
+    lines = [r"\begin{table*}[!t]", r"\centering", r"\small", r"\setlength{\tabcolsep}{4pt}",
              r"\begin{tabular}{@{}l" + "c" * len(local) + "@{}}", r"\toprule",
              " & ".join(["Cell"] + [n.replace("Qwen3-VL-", "Q3VL-").replace("Qwen3.5-", "Q3.5-")
                                     .replace("Gemma-4-12B", "Gemma") for _, n in local]) + r" \\",
@@ -165,7 +166,7 @@ def cal_vs_text():
               r"\caption{Calibrated / raw-text accuracy for key cells of the local models "
               r"(chance 0.25 for \task{missing} and \task{side}, 0.50 for probes). "
               r"Every claim in the text holds under both metrics unless stated.}",
-              r"\label{tab:caltext}", r"\end{table}"]
+              r"\label{tab:caltext}", r"\end{table*}"]
     out = OUT.parent / "cal_vs_text.tex"
     out.write_text("\n".join(lines) + "\n")
     print(f"wrote {out}")
@@ -185,7 +186,7 @@ def gpt55_table():
 
     def ci(v, a="acc"):
         return f"{fmt(v[a])} [{fmt(v['lo'])}, {fmt(v['hi'])}]"
-    lines = [r"\begin{table}[!t]", r"\centering", r"\scriptsize", r"\setlength{\tabcolsep}{2.5pt}",
+    lines = [r"\begin{table*}[!t]", r"\centering", r"\small", r"\setlength{\tabcolsep}{4pt}",
              r"\begin{tabular}{@{}lll@{}}", r"\toprule", r"\task{missing} & GPT-5.5 & Gemini \\",
              r"\midrule", r"\multicolumn{3}{@{}l}{\emph{Accuracy} ($n=160$ each)} \\"]
     for c, n in conds:
@@ -205,7 +206,7 @@ def gpt55_table():
               r"Bold: CI excludes 0 and $p_\text{Holm}<0.05$; otherwise inconclusive by the frozen rule "
               r"(no contrast meets the ``no cost'' rule). "
               r"Gemini CIs can differ by 0.01 from the main text owing to bootstrap resampling.}",
-              r"\label{tab:gpt55}", r"\end{table}"]
+              r"\label{tab:gpt55}", r"\end{table*}"]
     out = OUT.parent / "gpt55.tex"
     out.write_text("\n".join(lines) + "\n")
     print(f"wrote {out}")

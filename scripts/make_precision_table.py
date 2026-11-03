@@ -33,7 +33,7 @@ def main():
              for r in csv.DictReader(open(A / "cells.csv"))}
     paired = {(r["condition"], r["task"], r["metric"]): r
               for r in csv.DictReader(open(A / "paired.csv"))}
-    lines = [r"\begin{table}[!h]", r"\centering", r"\scriptsize", r"\setlength{\tabcolsep}{2pt}",
+    lines = [r"\begin{table*}[!t]", r"\centering", r"\small", r"\setlength{\tabcolsep}{4pt}",
              r"\begin{tabular}{@{}llllll@{}}", r"\toprule",
              r"Cue & Task ($n$) & 4-bit & bf16 & bf16 $-$ 4-bit & Text \\", r"\midrule"]
     for cond, task, cue, name in ROWS:
@@ -48,7 +48,7 @@ def main():
               r"verdicts by the frozen rule on unrounded bounds: equiv.\ = CI within $\pm0.10$, bounds included (full-cue \task{missing} ends exactly at the margin); diff.\ = CI excludes 0 and "
               r"$p_\text{Holm}<0.05$ (crop-level sign-flip test, Holm over the nine cells); inconcl.\ = "
               r"neither. Text: verdict on raw-text accuracy.}",
-              r"\label{tab:precision}", r"\end{table}"]
+              r"\label{tab:precision}", r"\end{table*}"]
     OUT.write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
 

@@ -12,6 +12,13 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 from PIL import Image
 
+# AAAI: no Type 3 fonts (TrueType is accepted) and figure text >= 9 pt as printed.
+# Figures are drawn at their printed width (column 3.3125 in) where possible;
+# fig1 is printed at 0.9 x its 7 in width, so its text is 10 pt.
+plt.rcParams.update({"pdf.fonttype": 42, "ps.fonttype": 42, "font.family": "sans-serif",
+                     "font.sans-serif": ["Arial", "Liberation Sans", "DejaVu Sans"]})
+COLW = 3.3125
+
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "paper" / "figures"
 IMG = ROOT / "data" / "items" / "main" / "img"
@@ -40,9 +47,9 @@ def fig1():
             for s in ax.spines.values():
                 s.set_visible(False)
             if i == 0:
-                ax.set_title(title, fontsize=9)
+                ax.set_title(title, fontsize=10)
             if j == 0:
-                ax.set_ylabel(label, fontsize=9)
+                ax.set_ylabel(label, fontsize=10)
     fig.subplots_adjust(left=0.05, right=0.995, top=0.95, bottom=0.005, wspace=0.03, hspace=0.03)
     OUT.mkdir(parents=True, exist_ok=True)
     fig.savefig(OUT / "fig1_examples.pdf")
@@ -52,19 +59,19 @@ def fig1():
 def fig5():
     stem = "natural__div2k-0849__{}0__interlock-intact-upright.png"
     ims = [Image.open(IMG / stem.format(t)) for t in ("missing", "missing_v")]
-    titles = ["Construction (MISSING): which piece fills the hole?",
-              "Verification (MISSING-V): which panel is correct?"]
+    titles = ["Construction (MISSING):\nwhich piece fills the hole?",
+              "Verification (MISSING-V):\nwhich panel is correct?"]
     # stacked so the figure fits one column next to its appendix text
-    fig, axes = plt.subplots(2, 1, figsize=(3.3, 6.4),
+    fig, axes = plt.subplots(2, 1, figsize=(COLW, 6.6),
                              gridspec_kw=dict(height_ratios=[ims[0].height / ims[0].width,
                                                              ims[1].height / ims[1].width]))
     for ax, im, t in zip(axes, ims, titles):
         ax.imshow(im)
-        ax.set_title(t, fontsize=7.5)
+        ax.set_title(t, fontsize=9)
         ax.set_xticks([]), ax.set_yticks([])
         for sp in ax.spines.values():
             sp.set_color("#999999")
-    fig.subplots_adjust(left=0.01, right=0.99, top=0.965, bottom=0.005, hspace=0.08)
+    fig.subplots_adjust(left=0.01, right=0.99, top=0.95, bottom=0.005, hspace=0.12)
     fig.savefig(OUT / "fig5_full_item.pdf")
     fig.savefig(OUT / "fig5_full_item.png", dpi=150)
 
@@ -98,7 +105,7 @@ COND_ORDER = [("interlock-intact-upright", "full cue"), ("interlock-intact-rotat
               ("square-eroded-rotated", "\u2212shape, eroded, rot."), ("blank-interlock", "shape only")]
 CHANCE = {"probe": .5, "probe_opt": .5, "probe_hole": .5, "probe_nbr": .5, "grid": 1 / 24}
 
-plt.rcParams.update({"font.size": 8, "axes.edgecolor": MUTED, "axes.linewidth": 0.6,
+plt.rcParams.update({"font.size": 9, "axes.edgecolor": MUTED, "axes.linewidth": 0.6,
                      "xtick.color": MUTED, "ytick.color": MUTED, "axes.labelcolor": INK,
                      "xtick.labelcolor": INK, "ytick.labelcolor": INK, "legend.frameon": False})
 
@@ -150,19 +157,19 @@ def fig2():
                 if len(r):
                     _dot(ax, j + (i - (len(ms) - 1) / 2) * 0.14, r.iloc[0], m)
         ax.axhline(.25, color=MUTED, linestyle="--", linewidth=0.8)
-        ax.set_xticks(range(len(COND_ORDER)), [c[1] for c in COND_ORDER], fontsize=6.5,
+        ax.set_xticks(range(len(COND_ORDER)), [c[1] for c in COND_ORDER], fontsize=9,
                       rotation=35, ha="right", rotation_mode="anchor")
         ax.set_title(title, fontsize=9, loc="left")
         _style(ax)
-    axes[0].set_ylabel("Accuracy (local: calibrated)")
+    axes[0].set_ylabel("Accuracy\n(local: calibrated)")
     handles = [plt.Line2D([], [], marker=m[3], color=m[2], linestyle="", markersize=5,
                           label=m[1]) for m in ms]
     handles.append(plt.Line2D([], [], color=MUTED, linestyle="--", linewidth=0.8,
                               label="chance"))
-    fig.legend(handles=handles, loc="upper center", ncol=len(handles), fontsize=6.5,
-               columnspacing=1.0, handletextpad=0.2,
-               bbox_to_anchor=(0.5, 1.02))
-    fig.subplots_adjust(left=0.07, right=0.995, top=0.84, bottom=0.27, wspace=0.05)
+    fig.legend(handles=handles, loc="upper center", ncol=4, fontsize=9,
+               columnspacing=1.2, handletextpad=0.2, borderaxespad=0.1,
+               bbox_to_anchor=(0.5, 1.0))
+    fig.subplots_adjust(left=0.1, right=0.995, top=0.775, bottom=0.325, wspace=0.05)
     _save(fig, "fig2_conditions")
 
 
@@ -170,7 +177,7 @@ def fig3():
     """The colour shortcut: random vs content-matched distractors."""
     d = cells()
     ms = present(d)
-    fig, axes = plt.subplots(1, 2, figsize=(3.4, 2.3), gridspec_kw={"width_ratios": [1.3, 1]})
+    fig, axes = plt.subplots(1, 2, figsize=(COLW, 2.6), gridspec_kw={"width_ratios": [1.3, 1]})
     ax = axes[0]
     for cj, (cond, lab) in enumerate([("interlock-intact-upright", "full cue"),
                                       ("square-intact-upright", "no shape")]):
@@ -185,12 +192,14 @@ def fig3():
                 ax.plot([x0, x1], [y0, y1], color=m[2], linewidth=1.2)
                 for x, y in pts:
                     ax.plot(x, y, m[3], color=m[2], markersize=5 if m[3] != "*" else 8)
-        ax.text(cj * 2.6 + 0.5, 0.06, lab, ha="center", fontsize=7)
-    ax.set_xticks([0, 1, 2.6, 3.6], ["rand", "matched", "rand", "matched"], fontsize=6.5)
-    ax.set_xlim(-0.4, 4.0)
+        ax.text(cj * 2.6 + 0.5, 0.06, lab, ha="center", fontsize=9)
+    ax.set_xticks([0, 1, 2.6, 3.6], ["rand", "matched", "rand", "matched"], fontsize=9)
+    for t in ax.get_xticklabels():
+        t.set_fontfamily(["Arial Narrow", "DejaVu Sans"])
+    ax.set_xlim(-0.45, 4.1)
     ax.axhline(.25, color=MUTED, linestyle="--", linewidth=0.8)
     ax.set_ylabel("Accuracy")
-    ax.set_title("Models", fontsize=8, loc="left")
+    ax.set_title("Models", fontsize=9, loc="left")
     _style(ax)
     ax = axes[1]
     v1 = pd.read_csv(ROOT / "outputs/controls/colour_main_v1.csv")
@@ -201,20 +210,23 @@ def fig3():
         a = v1[(v1.condition == full) & (v1.domain == dom)].acc_hist.mean()
         b = v2[(v2.condition == full) & (v2.domain == dom)].acc_hist.mean()
         ax.plot([0, 1], [a, b], color=MUTED, linewidth=1)
-        ax.text(-0.08, a, dom[:5], ha="right", va="center", fontsize=6)
+        ax.text(-0.08, a, dom[:5], ha="right", va="center", fontsize=9)
     ax.plot([0] * 4, [v1[(v1.condition == full) & (v1.domain == x)].acc_hist.mean() for x in doms],
             "o", color=INK, markersize=3.5)
     ax.plot([1] * 4, [v2[(v2.condition == full) & (v2.domain == x)].acc_hist.mean() for x in doms],
             "o", color=INK, markersize=3.5)
-    ax.set_xlim(-0.75, 1.3)
-    ax.set_xticks([0, 1], ["rand", "matched"], fontsize=6.5)
+    ax.set_xlim(-1.05, 1.5)
+    ax.set_xticks([0, 1], ["rand", "matched"], fontsize=9)
+    for t in ax.get_xticklabels():
+        t.set_fontfamily(["Arial Narrow", "DejaVu Sans"])
     ax.axhline(.25, color=MUTED, linestyle="--", linewidth=0.8)
-    ax.set_title("Colour baseline", fontsize=8, loc="left")
+    ax.set_title("Colour baseline", fontsize=9, loc="left")
     _style(ax)
     ax.set_yticklabels([])
     handles = [plt.Line2D([], [], marker=m[3], color=m[2], markersize=4, label=m[1]) for m in ms]
-    fig.legend(handles=handles, loc="lower center", ncol=2, fontsize=6, bbox_to_anchor=(0.5, -0.01))
-    fig.subplots_adjust(left=0.14, right=0.99, top=0.9, bottom=0.3, wspace=0.08)
+    fig.legend(handles=handles, loc="lower center", ncol=2, fontsize=9, bbox_to_anchor=(0.5, -0.01),
+               columnspacing=1.0, handletextpad=0.3)
+    fig.subplots_adjust(left=0.15, right=0.99, top=0.91, bottom=0.36, wspace=0.08)
     _save(fig, "fig3_shortcut")
 
 
@@ -232,7 +244,7 @@ def fig4():
         d = pd.concat([d, pd.read_csv(nbr)], ignore_index=True)
         steps.insert(2, ("probe_nbr", "same edge\ntab/blank"))
     cond = "blank-interlock"
-    fig, ax = plt.subplots(figsize=(3.4, 2.4))
+    fig, ax = plt.subplots(figsize=(COLW, 2.34))
     for i, m in enumerate(ms):
         xs, ys = [], []
         for j, (task, _) in enumerate(steps):
@@ -249,14 +261,18 @@ def fig4():
     p = par[par.task == "missing"].acc_parity.mean()
     xm = len(steps) - 1
     ax.plot([xm - .3, xm + .3], [p, p], color=INK, linewidth=1.2)
-    ax.text(xm + .3, p - .06, f"parity ref. {p:.2f}", ha="right", fontsize=6.5)
-    ax.set_xticks(range(len(steps)), [s[1] for s in steps], fontsize=6.5)
+    ax.text(xm + .3, p - .07, f"parity ref. {p:.2f}", ha="right", fontsize=9)
+    ax.set_xticks(range(len(steps)), [s[1] for s in steps], fontsize=9)
+    for t in ax.get_xticklabels():       # five two-line labels: narrow face, still 9 pt
+        t.set_fontfamily(["Arial Narrow", "DejaVu Sans"])
+    ax.set_xlim(-0.45, len(steps) - 0.55)
     ax.set_ylabel("Accuracy (shape-only image)")
     _style(ax, 1.05)
     handles = [plt.Line2D([], [], marker=m[3], color=m[2], linestyle="", markersize=4,
                           label=m[1]) for m in ms]
-    ax.legend(handles=handles, fontsize=6, loc="lower left")
-    fig.subplots_adjust(left=0.15, right=0.98, top=0.97, bottom=0.2)
+    ax.legend(handles=handles, fontsize=9, loc="lower left", handletextpad=0.2,
+              borderaxespad=0.2, labelspacing=0.25)
+    fig.subplots_adjust(left=0.135, right=0.995, top=0.97, bottom=0.235)
     _save(fig, "fig4_perception")
 
 
