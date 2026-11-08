@@ -217,11 +217,13 @@ def fig3():
     v2 = pd.read_csv(ROOT / "outputs/controls/colour_main.csv")
     full = "interlock-intact-upright"
     doms = ["natural", "histology", "oct", "fluorescence"]
+    names = dict(zip(doms, ["Natural", "H&E", "OCT", "Fluor."]))   # as in fig1
     for j, dom in enumerate(doms):
         a = v1[(v1.condition == full) & (v1.domain == dom)].acc_hist.mean()
         b = v2[(v2.condition == full) & (v2.domain == dom)].acc_hist.mean()
         ax.plot([0, 1], [a, b], color=MUTED, linewidth=1)
-        ax.text(-0.08, a, dom[:5], ha="right", va="center", fontsize=9)
+        ax.text(-0.08, a, names[dom], ha="right", va="center", fontsize=9, zorder=3,
+                bbox=dict(facecolor="white", edgecolor="none", pad=0.5))  # over chance line
     ax.plot([0] * 4, [v1[(v1.condition == full) & (v1.domain == x)].acc_hist.mean() for x in doms],
             "o", color=INK, markersize=3.5)
     ax.plot([1] * 4, [v2[(v2.condition == full) & (v2.domain == x)].acc_hist.mean() for x in doms],

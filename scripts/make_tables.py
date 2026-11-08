@@ -55,6 +55,7 @@ def label(c):
              "in-context probe_hole (shape-only image)": "hole probe (shape only)"}
     task = where.split(",")[0]
     dom = where.split(",")[1] if "," in where else ""
+    dom = {"oct": "OCT"}.get(dom, dom)
     if pred in ("P6", "P8"):
         where_txt = "full cue"
     elif pred == "P7":
@@ -65,7 +66,12 @@ def label(c):
 
 
 def fmt(x, nd=2):
-    return "--" if pd.isna(x) else f"{x:.{nd}f}".replace("-", "$-$")
+    if pd.isna(x):
+        return "--"
+    s = f"{x:.{nd}f}"
+    if float(s) == 0:                    # no "-0.00" for small negatives
+        s = s.lstrip("-")
+    return s.replace("-", "$-$")
 
 
 def fmt_p(p):
