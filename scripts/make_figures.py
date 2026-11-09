@@ -233,7 +233,7 @@ def fig3():
     for t in ax.get_xticklabels():
         t.set_fontfamily(["Arial Narrow", "DejaVu Sans"])
     ax.axhline(.25, color=MUTED, linestyle="--", linewidth=0.8)
-    ax.set_title("Colour baseline", fontsize=9, loc="left")
+    ax.set_title("Color baseline", fontsize=9, loc="left")
     _style(ax)
     ax.set_yticklabels([])
     handles = [plt.Line2D([], [], marker=m[3], color=m[2], markersize=4, label=m[1]) for m in ms]
