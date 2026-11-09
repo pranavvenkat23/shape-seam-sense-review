@@ -43,7 +43,7 @@ def main():
                      f"{f(p['est'])} [{f(p['lo'])}, {f(p['hi'])}] {SHORT[p['verdict']]} & "
                      f"{SHORT[pt['verdict']]} \\\\")
     lines += [r"\bottomrule", r"\end{tabular}",
-              r"\caption{Exploratory precision check for Qwen3-VL-4B (same items, prompts and "
+              r"\caption{Exploratory precision check for Qwen3-VL-4B (same items, prompts, and "
               r"inputs; calibrated accuracy). Paired difference with 95\% crop-cluster bootstrap CI; "
               r"verdicts by the frozen rule on unrounded bounds: equiv.\ = CI within $\pm0.10$, bounds included (full-cue \task{missing} ends exactly at the margin); diff.\ = CI excludes 0 and "
               r"$p_\text{Holm}<0.05$ (crop-level sign-flip test, Holm over the nine cells); inconcl.\ = "
