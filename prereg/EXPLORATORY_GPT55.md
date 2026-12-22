@@ -109,3 +109,9 @@ the cap.
   [-0.131, 0.056], inconclusive; seams +0.144 [0.044, 0.244], p_holm .022,
   effect; shape vs content +0.163 [0.056, 0.269], p_holm .022, effect. Total
   OpenAI spend $11.66 (incl. pilot). Reported in the paper as exploratory.
+- 2026-12-22, note added while preparing the final paper; no verdict changed:
+  the plan above calls a contrast "no cost" if the CI's upper bound is below
+  0.10, but scripts/analyze_gpt55.py also requires the lower bound to be above
+  -0.10. The paper reports the script's stricter rule and states the
+  difference. By the plan's wording alone, content removal (-0.037
+  [-0.131, 0.056]) would count as "no cost".

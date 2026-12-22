@@ -120,8 +120,8 @@ def main():
         prev = pred
         lines.append(" & ".join([name, rf"\raggedright {what}, {where}"]
                                 + [cells.get(k, "--") for k, _ in MODELS]) + r" \tabularnewline")
-    gem_note = (r"Gemini: text accuracy under its own protocol on 80 crops (P6, P8: 80 paired "
-                r"items on 40 crops), not comparable to the local columns.}" if FULL80.exists() else
+    gem_note = (r"Gemini: text accuracy under its own protocol on 80 crops (P6--P8: 40 crops; P6 "
+                r"and P8 use 80 paired items), not comparable to the local columns.}" if FULL80.exists() else
                 r"Gemini: text accuracy under its own protocol on 40--80 crops, not "
                 r"comparable to the local columns; P3 on the 40 original (paired) crops, "
                 r"P6/P8 on their 80 paired items.}")
@@ -209,8 +209,8 @@ def gpt55_table():
     lines += [r"\bottomrule", r"\end{tabular}",
               r"\caption{Exploratory GPT-5.5 evaluation beside Gemini, both computed by the frozen script "
               r"(text accuracy; crop-cluster bootstrap CIs; exact McNemar, Holm over the four contrasts). "
-              r"Bold: CI excludes 0 and $p_\text{Holm}<0.05$; otherwise inconclusive by the frozen rule "
-              r"(no contrast meets the ``no cost'' rule). "
+              r"Bold: CI excludes 0 and $p_\text{Holm}<0.05$; otherwise inconclusive by the frozen "
+              r"script's rule (see text for ``no cost''). "
               r"Gemini CIs can differ by 0.01 from the main text owing to bootstrap resampling.}",
               r"\label{tab:gpt55}", r"\end{table*}"]
     out = OUT.parent / "gpt55.tex"

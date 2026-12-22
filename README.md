@@ -1,7 +1,9 @@
-# Shape, Seam, or Sense? -- code, protocols and model outputs
+# Shape, Seam, or Sense? Code, protocols, and model outputs
 
-Review artifact for the paper *Shape, Seam, or Sense? Probing the Cues
-Vision-Language Models Use to Reassemble Natural and Biomedical Images*.
+Code and data for the paper *Shape, Seam, or Sense? Probing the Cues
+Vision-Language Models Use to Reassemble Natural and Biomedical Images* by
+Pranav Venkateswaran, accepted at the GSR-VLM workshop at AAAI-27
+(non-archival).
 
 The package contains the puzzle generator, the model runners, the scoring and
 analysis code, the pre-registration with its dated change log, the item
@@ -20,16 +22,18 @@ pip install -r requirements.txt
 `reproduce.sh` recomputes, from the saved replies and item specifications:
 the elicitation-protocol assignment, the pre-registered and exploratory
 analyses for the four local models, the Gemini reference (all 80 crops and
-the original 40), the neighbour-side probe control, the exploratory GPT-5.5
-evaluation, the exploratory full-precision check of Qwen3-VL-4B, and an independent recomputation that does not use the analysis
-code, and the pre-registered McNemar test for P1/P4 with the side-item
-uniqueness check. It then writes the paper's Tables 4-7 to `paper/tables/` and Figures 2,
-3 and 4 to `paper/figures/`, and compares every regenerated output with
-`reference/` (the outputs behind the paper). It should end with
-`40/40 outputs match reference/`. Runtime is under a minute on a laptop.
+the original 40), the neighbor-side probe control, the probe comparison with
+and without the "Answer:" prefill, the exploratory GPT-5.5 evaluation, the
+exploratory full-precision check of Qwen3-VL-4B, an independent recomputation
+that does not use the analysis code, and the pre-registered McNemar test for
+P1/P4 with the side-item uniqueness check. It then writes the paper's Tables
+4-7 to `paper/tables/` and Figures 2, 3, and 5 to `paper/figures/`, and
+compares the regenerated analysis outputs and tables with `reference/` (the
+outputs behind the paper). It should end with
+`41/41 outputs match reference/`. Runtime is under a minute on a laptop.
 
 Some inputs to the tables and figures come from checks that need the item
-images (colour-histogram baseline, tab/blank parity reference, the audit's
+images (color-histogram baseline, tab/blank parity reference, the audit's
 calibrated-versus-text table). Their saved results are included in
 `outputs/controls/` and `outputs/audit/`; the full pipeline below
 regenerates them.
@@ -49,9 +53,20 @@ python scripts/controls.py --items data/items/main/items.jsonl --n 20 --seed 1 \
 python scripts/audit_checks.py           # exploratory checks -> outputs/audit/
 python scripts/verify_items.py           # answer keys, pairing, uniqueness
 python scripts/check_duplicates.py       # source-image independence
-python scripts/build_probe_nbr.py        # neighbour-side probe items
-python scripts/make_figures.py fig1 fig5 # Figures 1 and 5 (example items)
+python scripts/build_probe_nbr.py        # neighbor-side probe items
+python scripts/make_figures.py fig1 fig5 # Figures 1 and 4 (example items)
 ```
+
+The `figN` names in `make_figures.py` are internal and do not all match the
+paper's numbering:
+
+| Paper | Function | File |
+|---|---|---|
+| Figure 1 | `fig1` | `fig1_examples.pdf` |
+| Figure 2 | `fig2` | `fig2_conditions.pdf` |
+| Figure 3 | `fig4` | `fig4_perception.pdf` |
+| Figure 4 | `fig5` | `fig5_full_item.pdf` |
+| Figure 5 | `fig3` | `fig3_shortcut.pdf` |
 
 ## Re-running the models (optional)
 
@@ -61,7 +76,7 @@ Not needed to reproduce the results; API runs are charged by the providers.
 - Local models (Apple silicon, 4-bit MLX checkpoints from `mlx-community`):
   `python scripts/run_main.py --assignment outputs/main/P2_assignment.json`.
   Format validation behind the assignment: `scripts/validate_protocol.py`,
-  `scripts/p2_assign.py`; neighbour-side control: `scripts/run_audit_probe.sh`.
+  `scripts/p2_assign.py`; neighbor-side control: `scripts/run_audit_probe.sh`.
 - Gemini 3.8 Flash (thinking level `LOW`, temperature 0):
   `python -m puzzlebench.run_gemini --help` (key in `GEMINI_API_KEY`).
 - Precision check (exploratory; plan, operational checks and amendments in
@@ -105,7 +120,7 @@ them) is included with its saved report in `outputs/audit/independent/`.
 | Domain | Source (mirror used) | Terms |
 |---|---|---|
 | Natural | DIV2K validation (Agustsson & Timofte 2017; `deepinv/DIV2K`) | academic research only |
-| H&E histology | LC25000 (Borkowski et al. 2019; `1aurent/LC25000`, shard 0) | no licence stated; described as freely available to AI researchers |
+| H&E histology | LC25000 (Borkowski et al. 2019; `1aurent/LC25000`, shard 0) | no license stated; described as freely available to AI researchers |
 | Retinal OCT | Kermany et al. 2018, test split (`zacharielegault/Kermany2017-OCT`) | CC BY 4.0 |
 | Fluorescence | BBBC039 (Caicedo et al. 2019; Ljosa et al. 2012; `niccogreek/bbbc039-cellpose`) | CC0 |
 
@@ -114,11 +129,11 @@ them against the checksums of the copies used. Source crops are drawn from
 the files present, so the BBBC039 download is restricted to the 199 files
 listed in `data/raw/bbbc039/sha256.txt` (the files used in the paper).
 
-## Licences
+## Licenses
 
 - **Code** (`src/`, `scripts/`, `reproduce.sh`): MIT, see `LICENSE`. The code
   is original to this project; it depends on the packages in the requirements
-  files under their own licences.
+  files under their own licenses.
 - **Source datasets**: not included and not covered by `LICENSE`; each keeps
   the terms in the *Data* table above.
 - **Saved model outputs** (`outputs/`, `reference/`): not covered by
@@ -129,8 +144,9 @@ listed in `data/raw/bbbc039/sha256.txt` (the files used in the paper).
 
 ## Notes
 
-- The pre-registration files are the dated records kept during the project,
-  lightly edited for anonymity and wording; dates, criteria, decisions and
-  results are unchanged.
+- The pre-registration files are the dated records kept during the project.
+  They were lightly edited for anonymous review and wording (for example,
+  notes on budget approvals); dates, criteria, decisions, and results are
+  unchanged. Later corrections are added as dated entries at the end.
 - Bootstrap intervals use fixed seeds; exact agreement with `reference/` was
   tested with the pinned versions in `requirements.txt`.

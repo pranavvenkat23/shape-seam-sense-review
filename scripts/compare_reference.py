@@ -30,7 +30,8 @@ PAIRS += [("outputs/openai/analysis/gpt-5.5.json", "openai/gpt-5.5.json"),
           ("outputs/main/P2_assignment.json", "P2_assignment.json"),
           ("outputs/audit/independent/report.txt", "audit/independent/report.txt")]
 PAIRS += [(f"outputs/audit/{f}", f"audit/{f}")
-          for f in ("p1p4_mcnemar.csv", "side_uniqueness_sensitivity.csv", "side_uniqueness_oracle.csv")]
+          for f in ("p1p4_mcnemar.csv", "side_uniqueness_sensitivity.csv", "side_uniqueness_oracle.csv",
+                    "pf_probe_check.csv")]
 PAIRS += [(f"outputs/precision/analysis/{f}", f"precision/{f}") for f in ("cells.csv", "paired.csv", "summary.json")]
 PAIRS += [(f"paper/tables/{f}", f"paper_tables/{f}")
           for f in ("contrasts.tex", "cal_vs_text.tex", "gpt55.tex", "precision.tex")]

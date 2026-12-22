@@ -184,9 +184,27 @@ def fig2():
     _save(fig, "fig2_conditions")
 
 
+def gemini_matched_same_holes():
+    """Gemini's full-cue missing accuracy on the holes it also saw as missing_rand."""
+    sys.path.insert(0, str(ROOT / "src"))
+    from puzzlebench.parsing import parse_final
+    items = {r["id"]: r for r in map(json.loads, open(ROOT / "data/items/main/items.jsonl"))}
+    ok = {}
+    for f in (ROOT / "outputs" / "gemini").glob("*_3.8flash_low.jsonl"):
+        for r in map(json.loads, open(f)):
+            if r["id"] in items:
+                it = items[r["id"]]
+                ok[r["id"]] = parse_final(r["text"], it["task"], it["choices"]) == it["answer"]
+    rand = [i for i in ok if items[i]["task"] == "missing_rand"
+            and items[i]["condition"] == "interlock-intact-upright"]
+    return np.mean([ok[i.replace("|missing_rand", "|missing")] for i in rand])
+
+
 def fig3():
-    """The colour shortcut: random vs content-matched distractors."""
+    """The color shortcut: random vs content-matched distractors on the same holes."""
     d = cells()
+    d.loc[(d.model == GEMINI[0]) & (d.task == "missing")
+          & (d.condition == "interlock-intact-upright"), "acc"] = gemini_matched_same_holes()
     ms = present(d)
     fig, axes = plt.subplots(1, 2, figsize=(COLW, 2.6), gridspec_kw={"width_ratios": [1.3, 1]})
     ax = axes[0]
@@ -213,8 +231,11 @@ def fig3():
     ax.set_title("Models", fontsize=9, loc="left")
     _style(ax)
     ax = axes[1]
-    v1 = pd.read_csv(ROOT / "outputs/controls/colour_main_v1.csv")
-    v2 = pd.read_csv(ROOT / "outputs/controls/colour_main.csv")
+    c = pd.read_csv(ROOT / "outputs/audit/colour_items.csv")     # all 160 holes, both versions
+    c[["domain", "source", "slot", "condition"]] = c.id.str.split("|", expand=True)
+    c = c.rename(columns={"colour_ok": "acc_hist"})
+    is_rand = c.slot.str.startswith("missing_rand")
+    v1, v2 = c[is_rand], c[~is_rand]
     full = "interlock-intact-upright"
     doms = ["natural", "histology", "oct", "fluorescence"]
     names = dict(zip(doms, ["Natural", "H&E", "OCT", "Fluor."]))   # as in fig1

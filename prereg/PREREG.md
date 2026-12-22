@@ -313,3 +313,12 @@ These are made for models that pass the full-cue above-chance check.
   recomputes the two borderline side items' parametric knob IoU (0.593,
   0.598; below τ = 0.6, so they meet the acceptance rule) and the side
   contrasts without them (changes ≤ 0.006 Gemini, ≤ 0.013 local models).
+- 2026-12-22. **Correction to the "P1 validation result" entry of 2026-10-31,
+  found while preparing the final paper; no analysis, assignment, or decision
+  changed.** That entry compares Qwen3.5-9B's isolated-probe accuracy of 1.00
+  under P0 with 4/8 under P1, but the two were scored differently (calibrated
+  accuracy in the screen against raw text on the eight validation items).
+  Scored the same way on the same eight items, raw text gives 7/8 under P0 and
+  4/8 under P1 (uncalibrated likelihood: 7/8 and 5/8). The paper reports 7/8
+  and 4/8. Counts for all four models: scripts/pf_probe_check.py ->
+  outputs/audit/pf_probe_check.csv.

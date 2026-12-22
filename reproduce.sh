@@ -1,7 +1,7 @@
 #!/bin/sh
 # Recompute every analysis output that depends only on the saved model
 # records and item specifications, regenerate the paper's tables and
-# Figures 2, 3 and 4, and compare the results with
+# Figures 2, 3, and 5, and compare the results with
 # reference/. Needs no datasets, no GPU and no API key (about a minute).
 set -eu
 cd "$(dirname "$0")"
@@ -33,6 +33,9 @@ echo "== neighbour-side probe control"
 $PY scripts/main_analysis.py --items data/items/audit_probe_nbr/items.jsonl \
     --runs outputs/audit/probe_nbr/*.jsonl --out outputs/audit/probe_nbr_analysis > /dev/null
 
+echo "== probes with and without the Answer: prefill (saved validation replies)"
+$PY scripts/pf_probe_check.py > /dev/null
+
 echo "== Gemini reference (text accuracy): all 80 crops, and the original 40"
 $PY scripts/main_analysis.py --items $ITEMS --runs outputs/gemini/*_3.8flash_low.jsonl \
     --metric acc_text --out outputs/gemini/analysis_full80 > /dev/null
@@ -63,7 +66,7 @@ echo "== tables and figures -> paper/"
 mkdir -p paper/tables paper/figures
 $PY scripts/make_tables.py > /dev/null
 $PY scripts/make_precision_table.py > /dev/null
-$PY scripts/make_figures.py fig2 fig3 fig4
+$PY scripts/make_figures.py fig2 fig3 fig4   # the paper's Figures 2, 5, and 3
 
 echo "== compare with reference/"
 $PY scripts/compare_reference.py
